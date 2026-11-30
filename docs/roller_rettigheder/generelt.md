@@ -52,7 +52,7 @@ Administratorroller giver **SKRIV adgang** til overordnede moduler:
 - Databehandling
 
 
-**Lokal administrator**
+****Lokal administrator****
   - Øverste rettighedsrolle for kommunen.
   - SKRIV adgang til alt i organisationen.
   - Kan oprette og slette brugere og objekter.
@@ -60,29 +60,29 @@ Administratorroller giver **SKRIV adgang** til overordnede moduler:
   - Kan redigere ALLE rettigheder på en bruger.
   - Anbefaling: 1-3 lokale administratorer pr. kommune.
 
-**Organisations administrator**
+****Organisations administrator****
   - SKRIV adgang til organisationsmodulet.
   - Kan læse i andre moduler.
   - Kan oprette brugere, redigere stamdata, kontaktinfo og forretningsroller
   - Kan tilføje/fjerne Administratorrollen Organisations admin på andre brugere
   - OBS! Kun Lokal administrator kan slette brugere og organisationsenheder.
 
-**System administrator**
+****System administrator****
   - SKRIV adgang til systemmodulet.
   - Kan redigere/slette data og tilføje systemroller - I system modulet.
   - Kan tilføje/fjerne Administratorrollen System admin på andre brugere
   - Kan læse i andre moduler
 
-**Kontrakt administrator (inkl. databehandling)**
+****Kontrakt administrator (inkl. databehandling)****
   - SKRIV adgang til kontrakt- og databehandlingsmodulet.
   - Kan redigere/slette data og tilføje relevante roller - I kontrakt og databehandling modulerne.
   - Kan tildele/fjerne Administratorrollen Kontrakt admin på andre brugere
   - Kan læse i andre moduler
 
 >
-> **Administrator roller tildeles via:**
+> ****Administrator roller tildeles via:****
 >
-> **Organisation → Brugere → Redigér**
+> ****Organisation → Brugere → Redigér****
  
 <img width="1697" height="385" alt="Roller_rettigheder - 1" src="https://github.com/user-attachments/assets/23412b45-b373-4f8b-bd27-5fb464e99015" />
 
