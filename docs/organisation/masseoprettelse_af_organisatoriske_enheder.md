@@ -40,6 +40,7 @@ Masseoprettelse af organisationsenheder gøres på følgende måde:
   Når du åbner arket, kan du se data for de organisationsenheder (hvis nogen), jeres kommune allerede har indtastet i Kitos.
   
 <br></br>
+
 <img width="404" height="140" alt="image" src="https://github.com/user-attachments/assets/53d62093-e259-433d-996c-5a42988de861" />
 
 
