@@ -7,7 +7,7 @@ parent: Roller og rettigheder
 
 
 # Roller og rettigheder i OS2KITOS  
-**Dato:** 09.07.24  
+**Dato:** 09.12.26  
 **Kontakt:** OS2KITOS Sekretariatet – [info@kitos.dk](mailto:info@kitos.dk)  
 **Web:** [www.kitos.dk](https://www.kitos.dk)
 
