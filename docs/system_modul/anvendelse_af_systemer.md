@@ -9,7 +9,7 @@ Her kan du se en vejledende til hvordan man tager systemer i anvendelse fra OS2K
 
 # Anvendelse af IT-systemer
 
-**
+
 
 ## Baggrund
 
