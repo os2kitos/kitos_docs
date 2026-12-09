@@ -10,7 +10,6 @@ Her kan du se en vejledende til hvordan man tager systemer i anvendelse fra OS2K
 # Anvendelse af IT-systemer
 
 
-
 ## Baggrund
 
 IT-systemkataloget er det samlede katalog over alle registrerede IT-systemer i Kitos. Det er således i IT-systemkataloget, kommunerne kan plukke de systemer ud, som anvendes i den pågældende kommune.
