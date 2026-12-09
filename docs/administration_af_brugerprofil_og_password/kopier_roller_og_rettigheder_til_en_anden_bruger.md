@@ -4,6 +4,13 @@ layout: default
 nav_order: 4
 parent: Administration af brugerprofil og password
 ---
+
+# Kopier roller og rettigheder til en anden bruger 
+**Dato:** 09.12.26  
+**Kontakt:** OS2KITOS Sekretariatet – [info@kitos.dk](mailto:info@kitos.dk)  
+**Web:** [www.kitos.dk](https://www.kitos.dk)
+
+---
 Vejledning til hvordan du kan kopiere en brugers roller til en anden bruger.
 
 
