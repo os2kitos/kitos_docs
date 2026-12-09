@@ -3,7 +3,6 @@ title: Adgang til funktionaliteten
 layout: default
 nav_order: 3
 parent: FK Organisation
-last_updated: 09.12.2026
 ---
 
 ## Adgang til funktionaliteten
