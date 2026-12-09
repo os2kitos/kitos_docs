@@ -5,9 +5,12 @@ nav_order: 3
 parent: Administration af brugerprofil og password
 ---
 
-**Dato:** 09.07.24  
+# Rediger din egen brugerprofil 
+**Dato:** 09.12.26  
 **Kontakt:** OS2KITOS Sekretariatet – [info@kitos.dk](mailto:info@kitos.dk)  
 **Web:** [www.kitos.dk](https://www.kitos.dk)
+
+---
 
 Vejledning til hvordan du redigere i din egen brugerprofil
 
