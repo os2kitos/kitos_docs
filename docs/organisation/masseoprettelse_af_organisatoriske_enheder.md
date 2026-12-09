@@ -1,5 +1,5 @@
 ---
-title: Massseoprettelse af organisatoriske enheder
+title: Masseoprettelse af organisatoriske enheder
 layout: default
 nav_order: 3
 parent: Organisation
