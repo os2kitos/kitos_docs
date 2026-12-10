@@ -371,7 +371,7 @@ Det gør du ved at sætte en markering ud for de relevante enheder i organisatio
 
 <img width="1482" height="688" alt="image" src="https://github.com/user-attachments/assets/f90a9573-c175-424c-ac2a-56c0719d9e00" />
 
-### antal niveauer
+### Antal niveauer
 Her kan du angive hvor mange niveauer i organisationshierarkiet du vil have vist - Det kan gøre det mere overskueligt at finde din relevante enhed, såfremt i har et stort organisationsdiagram.
 
 ### Medtag overordnet enhed
