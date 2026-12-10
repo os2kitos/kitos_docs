@@ -10,7 +10,7 @@ Der findes forskellige typer af API adgange i Kitos, herunder listes mulighedern
 # API bruger
 
 En API-bruger er som udgangspunkt en normal bruger, men isoleret til API-adgang.  
-Det vil sige, at brugeren har **læseadgang** til alle systemobjekter i den kommune, hvor brugeren er oprettet.
+Det vil sige, at brugeren har **læseadgang** til alle systemobjekter i den kommune, hvor brugeren er oprettet. Stork.
 
 ## Rettigheder
 
