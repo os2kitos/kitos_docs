@@ -565,5 +565,38 @@ Du tilføjer lokale KLE-opgaver til kommunens IT-system ved at klikke på **"Til
 
 Læs mere om dette i menupunktet [Advis](https://os2kitos.github.io/kitos_docs/docs/advis/)
 
+# Fanen Lokale referencer
+
+Her kan angives referencer til IT systemet.
+
+<img width="1322" height="318" alt="image" src="https://github.com/user-attachments/assets/d53b2ccd-9035-430e-acde-749875a6777e" />
+
+## Lokale referencer
+
+Her kan du oprette og vedligeholde organisationens egne lokale referencer ved at klikke på **"Tilføj reference"**.
+
+Referencer kan være:
+
+- Henvisninger til fysiske eller elektroniske arkiver
+- URL-links til internet-, intranet- eller dokumentressourcer
+- Referencer til SBSYS og KMD SAG ESDH
+
+I oversigten vises alle lokale referencer.
+
+URL-referencer kan åbnes direkte, og referencer kan redigeres eller slettes via ikonerne i højre side.
+
+### Visning i kolonneoverblik og udtræk
+
+Den første lokale reference vises automatisk i overblikket.
+
+Har du flere referencer, kan du vælge én af dem til visning ved at klikke på **"Vis i overblik"**, når du opretter eller redigerer en reference.
+
+> **Bemærk:**
+>
+> Der kan kun vises én lokal reference ad gangen i overblikket.
+
+Sekretariatet kan også tilknytte referencer til et IT-system via det fælles IT-systemkatalog.
+
+Disse vises under **"Data fra IT-systemkataloget"** og kan ikke ændres lokalt.
 
 
