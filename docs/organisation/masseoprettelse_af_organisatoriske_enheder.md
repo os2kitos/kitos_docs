@@ -33,7 +33,7 @@ Masseoprettelse af organisationsenheder gøres på følgende måde:
 
 - Du har nu mulighed for at hente og udfylde excel-ark samt efterfølgende uploade dette til Kitos.
   
-- <br>
+<br>
 
 <img width="312" height="204" alt="image" src="https://github.com/user-attachments/assets/09d8221e-2265-4af6-ad8d-886e5d0c7508" />
 
