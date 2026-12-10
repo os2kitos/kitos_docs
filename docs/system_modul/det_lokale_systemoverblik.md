@@ -382,9 +382,6 @@ Hvis du klikker på **Medtag overordnet enhed**, inden du vælger dine relevante
 >
 > Disse registreringer forsvinder **ikke** automatisk igen, hvis du afmarkerer feltet.
 
-## Antal niveauer
-
-Her kan du vælge, hvor mange niveauer af dit organisationshierarki du vil have vist.
 
 ## Ansvarlig organisation
 
@@ -395,4 +392,7 @@ Når der er udfyldt organisationsenheder i *Relevante organisationsenheder* , ka
 > Du skal have markeret enhederne i organisationsdiagrammet, før du kan vælge den ansvarlige enhed i feltet **Vælg ansvarlig organisationsenhed**.
 >
 > Hvis du gør det i den forkerte rækkefølge, er der ikke nogen valgmuligheder under feltet **Vælg ansvarlig organisationsenhed**.
+>
+> <img width="1502" height="682" alt="image" src="https://github.com/user-attachments/assets/a656fde3-6688-4008-93f1-2a1059220b4e" />
+
 
