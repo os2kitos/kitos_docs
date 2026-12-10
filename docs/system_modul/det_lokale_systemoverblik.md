@@ -530,3 +530,34 @@ Ved markering af denne, vises de systemer i hierarkiet, som er tilgængelige via
 ## Vis anvendelse
 
 Ved markering af denne, vises de systemer i hierarkiet, som organisationen aktuelt har taget i anvendelse.
+
+# Lokale KLE
+
+## Nedarvede opgaver (Data fra IT Systemkataloget)
+
+Her vises de KLE-opgaver, som er tilknyttet systemet via det fælles IT-systemkatalog og automatisk nedarvet til systemanvendelsen.
+
+Hvis en KLE-opgave ikke er relevant for organisationens anvendelse af systemet, kan den fjernes ved at klikke på skraldespandsikonet ud for KLE-opgaven.
+
+Den fjernede KLE-opgave vil fortsat være synlig i oversigten, men vises med gennemstregning og indgår ikke i kolonneoverblikket.
+
+Ønsker du senere at gendanne KLE-opgaven, kan dette gøres via **"+"-ikonet**, som vises ud for den gennemstregede KLE-opgave.
+
+## Lokale KLE-opgaver
+
+Her kan du tilknytte lokale KLE-opgaver, som afviger fra eller supplerer de KLE-opgaver, der er tilknyttet systemet via det fælles systemkatalog.
+
+Funktionen gør det muligt at registrere lokale variationer i systemets anvendelse, så systemregistreringen afspejler den faktiske brug i organisationen.
+
+Du tilføjer lokale KLE-opgaver til kommunens IT-system ved at klikke på **"Tilknyt opgave"** og herefter:
+
+1. Vælge den relevante hovedgruppe.
+2. Vælge den relevante undergruppe.
+3. Fremsøge og tilknytte opgaven.
+
+> **Bemærk:**
+>
+> Du kan gentage processen lige så mange gange, som der er behov for.
+
+<img width="1491" height="619" alt="image" src="https://github.com/user-attachments/assets/ff0c05be-81aa-4c08-81da-00e735783f53" />
+
