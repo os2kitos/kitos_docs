@@ -136,3 +136,7 @@ Det tager et par minutter. Marker opgaven som udført bagefter.
 
 - Undgå at skifte frem og tilbage mellem Kitos og Wired Relations
 - Kontakt os gerne for afklaring, hvis I er i tvivl
+
+<img width="578" height="280" alt="team-planning-work-concept-employees-260nw-2665311561" src="https://github.com/user-attachments/assets/40991ba2-2f8f-482c-a94b-b05d2362328a" />
+
+
