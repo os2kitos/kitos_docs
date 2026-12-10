@@ -410,3 +410,98 @@ Hvis der ikke er knyttet nogen snitflade til systemet, vil der blot stå:
 **Systemet udstiller ingen snitflader.**
 
 Udstillersystemet til en snitflade registreres i snitfladekataloget - Læs evt. mere i menupunktet [snitflader og relationer](https://os2kitos.github.io/kitos_docs/docs/snitflader_og_relationer/)
+
+# Fanen Arkivering
+
+Her findes to faner - Den ene er lokal data og den anden fane er data fra det fælles systemkatalog.
+
+<img width="1485" height="585" alt="image" src="https://github.com/user-attachments/assets/f0ac9905-e6c4-4eb5-b633-e422eb2296c2" />
+
+## Lokal data fra kommunen
+
+## Arkivering
+
+Her kan du angive lokale oplysninger omkring arkivering.
+
+### Arkiveringspligt
+
+Her kan du angive, om der er arkiveringspligt på jeres lokale anvendelse af systemet.
+
+Det er først, når du har sat en værdi i feltet, at de øvrige felter på siden åbner sig op.
+
+Vi følger udfaldene fra Rigsarkivets D-guldliste.
+
+> **Bemærk!**
+>
+> Blankt felt = der er ikke taget stilling.
+
+### Arkivtype
+
+Her kan du angive, hvilken arkivtype der er tale om, f.eks.:
+
+- Løbende
+- Periode
+- Øjebliksbillede
+
+### Arkiveringssted
+
+Her kan du tilføje arkiveringsstedet.
+
+Hvis det ønskede arkiveringssted ikke findes på listen, kan KITOS-sekretariatet oprette nye arkiveringssteder efter henvendelse.
+
+### Arkiveringsleverandør
+
+Her kan du angive, hvilken leverandør der udfører arkiveringen.
+
+### Arkiveringsteststed
+
+Her kan du angive, hvor du får arkiveringen testet.
+
+Hvis det ønskede arkiveringsteststed ikke findes på listen, kan KITOS-sekretariatet oprette nye arkiveringssteder efter henvendelse.
+
+### Arkiveringsbemærkninger
+
+Her kan du tilføje eventuelle bemærkninger i forbindelse med arkiveringen.
+
+### Arkiveringsfrekvens
+
+Her kan du angive arkiveringsfrekvens i antal år.
+
+### Dokumentbærende
+
+Her kan du markere, om systemet er dokumentbærende.
+
+### Er der arkiveret fra systemet
+
+Her kan du angive, om der er foretaget en arkivering.
+
+
+## Tilføj journalperiode
+
+Her kan du angive:
+
+- Startdato
+- Slutdato
+- Arkiv-id
+- Du kan angive, om der er sket godkendelse
+
+Du kan indtaste flere rækker.
+
+## Data fra IT systemkataloget
+
+### Information om Rigsarkivets vejledning til arkivering
+
+Her vises Rigsarkivets vejledning til arkivering fra det fælles systemkatalog.
+
+Naviger direkte til systemets stamdata via linket øverst i højre side.
+
+### Information om Rigsarkivets vejledning i systemkataloget
+
+<img width="1524" height="386" alt="image" src="https://github.com/user-attachments/assets/d8e77618-db35-4f3f-94dd-63e683c26a91" />
+
+
+Navigerer du til systemkataloget, kan du under **Rigsarkivets vejledning til arkivering** på systemet se den værdi, der måtte være indtastet i IT-systemkataloget på baggrund af Rigsarkivets D-Guldliste.
+
+Det er også denne værdi, der vises her.
+
+I systemkataloget er der yderligere et link til Rigsarkivet, hvis du har brug for yderligere information.
