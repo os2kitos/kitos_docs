@@ -561,3 +561,9 @@ Du tilføjer lokale KLE-opgaver til kommunens IT-system ved at klikke på **"Til
 
 <img width="1491" height="619" alt="image" src="https://github.com/user-attachments/assets/ff0c05be-81aa-4c08-81da-00e735783f53" />
 
+# Fanen Advis
+
+Læs mere om dette i menupunktet [Advis](https://os2kitos.github.io/kitos_docs/docs/advis/)
+
+
+
