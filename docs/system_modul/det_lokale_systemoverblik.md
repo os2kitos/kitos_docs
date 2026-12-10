@@ -395,4 +395,6 @@ Når der er udfyldt organisationsenheder i *Relevante organisationsenheder* , ka
 >
 > <img width="1502" height="682" alt="image" src="https://github.com/user-attachments/assets/a656fde3-6688-4008-93f1-2a1059220b4e" />
 
+# Fanen relationer
 
+Der henvises til vejledningen i menuen om [snitflader og relationer](../snitflader_og_relationer.html)
