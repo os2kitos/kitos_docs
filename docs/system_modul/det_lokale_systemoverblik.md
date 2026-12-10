@@ -46,11 +46,7 @@ Bemærk her, at det er muligt for kommunens lokaladministrator at skjule felter 
 <img width="1310" height="1211" alt="image" src="https://github.com/user-attachments/assets/c572e5bf-6e52-4bb1-b00c-577d5080d394" />
 
 
-Felterne øverst med overskriften:
-
-**<Systemnavn> i <kommunenavn>**
-
-er felter, hvor du kan indtaste informationer, der er specifikke for din kommunes anvendelse af systemet.
+Her er en række lokale felter, hvor man kan indtaste informationer, der er specifikke for din kommunes anvendelse af systemet.
 
 ## Felter på systemforsiden
 
