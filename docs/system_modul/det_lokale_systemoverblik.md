@@ -505,3 +505,28 @@ Navigerer du til systemkataloget, kan du under **Rigsarkivets vejledning til ark
 Det er også denne værdi, der vises her.
 
 I systemkataloget er der yderligere et link til Rigsarkivet, hvis du har brug for yderligere information.
+
+# Fanen Hierarki
+
+
+## Systemhierarki
+
+Hvis systemet indgår i et system hierarki, vises sammenhængen her. 
+
+Hierarkiet giver overblik over relationerne mellem systemer og gør det muligt at se både overordnede og underliggende systemer.
+
+
+<img width="1470" height="507" alt="image" src="https://github.com/user-attachments/assets/b0f37c0e-ac83-4f7a-a954-9c874d0bd665" />
+
+
+> **Bemærk:**
+>
+> Kun Global Admin kan registrere eller ændre systemhierarkier. Ønsker om oprettelse eller ændring skal derfor meldes ind til KITOS-sekretariatet.
+
+## Vis tilgængelighed
+
+Ved markering af denne, vises de systemer i hierarkiet, som er tilgængelige via det fælles systemkatalog, og som fortsat kan tages i anvendelse af organisationer.
+
+## Vis anvendelse
+
+Ved markering af denne, vises de systemer i hierarkiet, som organisationen aktuelt har taget i anvendelse.
