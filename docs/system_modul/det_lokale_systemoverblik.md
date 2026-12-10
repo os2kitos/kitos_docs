@@ -397,4 +397,4 @@ Når der er udfyldt organisationsenheder i *Relevante organisationsenheder* , ka
 
 # Fanen relationer
 
-Der henvises til vejledningen i menuen om [snitflader og relationer](../snitflader_og_relationer.html)
+Der henvises til vejledningen i menuen om [snitflader og relationer](https://os2kitos.github.io/kitos_docs/docs/snitflader_og_relationer/)
