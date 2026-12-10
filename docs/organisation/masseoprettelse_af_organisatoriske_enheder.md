@@ -42,7 +42,7 @@ Masseoprettelse af organisationsenheder gøres på følgende måde:
 - Tryk først på linket under **Step 1 – Hent og udfyld ark**.  
   Når du åbner arket, kan du se data for de organisationsenheder (hvis nogen), jeres kommune allerede har indtastet i Kitos.
   
-<br></br>
+<br>
 
 <img width="404" height="140" alt="image" src="https://github.com/user-attachments/assets/53d62093-e259-433d-996c-5a42988de861" />
 
@@ -51,9 +51,9 @@ Masseoprettelse af organisationsenheder gøres på følgende måde:
 
 
 - Tryk derefter på **Vælg fil** under **Step 2 – Upload udfyldt ark**, vælg det ark du netop har gemt, og tryk **Upload**.
-- 
+
 <img width="450" height="290" alt="image" src="https://github.com/user-attachments/assets/b55b02fc-b2ce-4ff5-a4dc-99d64b1d3fdc" />
-<br></br>
+<br>
 
 Du får en kvitteringsmeddelelse om, at dine data nu er oprettet i systemet, og du kan nu gå i
 Organisationsmodulet og se de oprettede enheder og evt. give dem et enheds‑ID.
