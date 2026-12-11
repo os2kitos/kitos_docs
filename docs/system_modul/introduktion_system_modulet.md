@@ -54,19 +54,11 @@ Nu vil du få vist kolonnen **Systemejer**, og du kan sortere og filtrere efter 
 
 Når du åbner et objekt fra oversigten, vil du se oplysninger som vedrører den lokale anvendelse af systemet. Informationer fra IT Systemkataloget vil fremgå nederst i fanen Systemforside, men kan ikke ændres.
 
-## Anvendelseshistorik
-
-Denne rummer en oversigt over de systemer som en kommune tager ud af anvendelse og vælger at
-gemme ”anvendelseshistorik” på.
-
-Se mere under menupunktet "Anvendelseshistorik".
-
-
-## Oversigten IT Systemkatalog
-
-IT Systemkataloget omfatter samtlige systemer, som er indberettet og registreret i Kitos.
+## Anvendelseshistorik<img width="1913" height="723" alt="Billede  Systemkatalog" src="https://github.com/user-attachments/assets/f3e82f9c-db86-4acf-aab4-56724c3239e7" />
 
 I venstre kolonne **Anvendes** kan du se, om det pågældende system er taget i anvendelse i jeres kommune.
+
+
 
 Åbner du et objekt fra oversigten, vil du få vist oplysninger vedrørende systemet. Dette er fælles data, som vedligeholdes af sekretariatet. 
 Hvis du opdager, at der er fejl i data i IT Systemkataloget, så meld det ind til Kitos-Sekretariatet på [info@kitos.dk](mailto:info@kitos.dk). Vi har alle et fælles ansvar for at data er opdateret.
