@@ -54,9 +54,9 @@ Nu vil du få vist kolonnen **Systemejer**, og du kan sortere og filtrere efter 
 
 Når du åbner et objekt fra oversigten, vil du se oplysninger som vedrører den lokale anvendelse af systemet. Informationer fra IT Systemkataloget vil fremgå nederst i fanen Systemforside, men kan ikke ændres.
 
-## Anvendelseshitorik
+## Anvendelseshistorik
 
-Denne rummer en oversigt over de systemer en kommune tager ud af anvendelse og vælger at
+Denne rummer en oversigt over de systemer som en kommune tager ud af anvendelse og vælger at
 gemme ”anvendelseshistorik” på.
 
 Se mere under menupunktet "Anvendelseshistorik".
@@ -68,23 +68,25 @@ IT Systemkataloget omfatter samtlige systemer, som er indberettet og registreret
 
 I venstre kolonne **Anvendes** kan du se, om det pågældende system er taget i anvendelse i jeres kommune.
 
-Åbner du et objekt fra oversigten, vil du få vist oplysninger vedrørende systemet, og altså ikke den lokale anvendelse.
-
+Åbner du et objekt fra oversigten, vil du få vist oplysninger vedrørende systemet. Dette er fælles data, som vedligeholdes af sekretariatet. 
 Hvis du opdager, at der er fejl i data i IT Systemkataloget, så meld det ind til Kitos-Sekretariatet på [info@kitos.dk](mailto:info@kitos.dk). Vi har alle et fælles ansvar for at data er opdateret.
+
+<img width="1841" height="746" alt="Billede  Systemoplysninger" src="https://github.com/user-attachments/assets/05f726c6-41ff-46db-951b-2884887d9db0" />
 
 ### Opsætning i IT systemkatalog
 
-I det offentlige systemkatalog er der en Kitos standard opsætning, som alle brugere får vist hvis de trykker på **GENDAN** knappen.
+Det er muligt at tilpasse visningen af systemkataloget, dvs. eks. fjerne kolonner som ikke anvendes lokalt. Tryk på "Tilpas kolonner" i højre hjørne. Data slettes ikke. Det er kun visningen der redigeres. 
+Det er altid muligt at vende tilbage til standardopsætningen, ved at trykke på **GENDAN** knappen.
 
-Dvs. man kan ikke gemme en kommune standard opsætning i systemkataloget, ligesom man kan i det lokale system, kontrakt og databehandler oversigt.
+Det er ikke muligt at gemme en lokale kommune standardopsætning i systemkataloget. Det kan man derimod i det lokale systemoverblik, og den lokale kontrakt- og databehandleroversigt.
 
-Hvis en bruger i systemkataloget rykker rundt på kolonnerne, så gemmer systemet automatisk den opsætning til brugeren. Trykker brugerne så på **GENDAN**, så gendannes Kitos standardopsætningen for brugeren.
+Hvis en bruger i systemkataloget rykker rundt på kolonnerne, så gemmer systemet automatisk den opsætning til brugeren. Trykker brugerne så på **GENDAN**, så gendannes standardopsætningen for brugeren.
 
 Man kan ligeledes gemme et filter ved at trykke på **GEM**. Et gemt filter fremvises ved at trykke på **ANVEND** knappen og slettes på **SLET**.
 
-```text
-[INDSÆT BILLEDE HER]
-```
+<img width="1918" height="468" alt="Billede  Genddan opsætning i systemkataloget" src="https://github.com/user-attachments/assets/e8dc8117-5ea6-4ab0-8c30-5e78dc312bc2" />
+
+
 
 ## Oversigten Snitfladekatalog
 
