@@ -29,9 +29,12 @@ Modulet består af fire dele:
 
 
 
-De to kataloger er fælles oplysninger, som alle kommuner deler.
+De to kataloger (IT systemkatalog og Snitfladekatalog) er fælles kataloger, som alle kommuner deler.
 
-Hvis du ønsker at få tilføjet et system eller en snitflade, skal du kontakte Kitos-Sekretariatet, men undersøg først om systemet eller snitfladen allerede er oprettet i et af katalogerne, evt. under en alternativ betegnelse.
+Hvis du ønsker at få tilføjet et system eller en snitflade, skal du kontakte Kitos-Sekretariatet, men undersøg først om systemet eller snitfladen allerede er oprettet i et af katalogerne, evt. under en alternativ betegnelse. Det er muligt at søge og få et overblik over alle systemer der er tilknyttet en given rettighedhaver. 
+
+<img width="1916" height="560" alt="Billede  Søg rettighedshaver" src="https://github.com/user-attachments/assets/e05d557a-11d0-467b-a76f-1d91f18dda19" />
+
 
 Systemer og snitflader kan være enten lokale eller offentlige – i Kitos kaldes det, at et system/snitflade har lokal eller offentlig synlighed.
 
