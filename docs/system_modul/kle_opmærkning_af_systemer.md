@@ -10,7 +10,13 @@ Vejledningen i hvordan man KLE opmærker sine IT-systemer i OS2Kitos.
 
 Alle IT-systemer der oprettes i IT-systemkataloget i Kitos, bliver opmærket med KLE af Kitos sekretariatet.
 
-Du kan se denne KLE-opmærkning både i præsentationen af det enkelte IT-system i IT-systemkataloget, i fanen "data fra systemkataloget på jeres lokale systemforsiden for IT-systemer i anvendelse, samt i kolonneoverblikket.
+Du kan se denne KLE-opmærkning flere steder:
+
+- På det enkelte IT-system i IT-systemkataloget
+- På jeres lokale systemforside i rubrikken "Data fra systemkataloget"
+- Fanen Lokale KLE
+- Kolonneoverblikket i systemkataloget
+- Kolonneoverblikket i lokale systemoverblik
 
 Der er mulighed for, at I kan tilføje eller rette KLE-opmærkningen til i den enkelte kommune, samt muligheden for at oprette lokale KLE-numre.
 
@@ -33,18 +39,17 @@ Eksempler kan være:
 - Masterdata og registre
 
 
-Er I ikke enige i den konkrete KLE-opmærkning, er I meget velkomne til at henvende jer til sekretariatet med alternative forslag:
-
-[info@kitos.dk](mailto:info@kitos.dk)
+Er I ikke enige i den konkrete KLE-opmærkning, er I meget velkomne til at henvende jer til sekretariatet med alternative forslag: [info@kitos.dk](mailto:info@kitos.dk)
 
 
-Her vises KLE i det lokale systemoverblik i fanen "data fra systemkataloget.
+*Her vises KLE i det lokale systemoverblik i fanen "data fra systemkataloget.*
 
 <img width="1736" height="1004" alt="image" src="https://github.com/user-attachments/assets/e2b6ca5a-0d48-4542-8b8b-f634df6f3c11" />
 
-Her vises KLE i det lokale systemoverblik under fanen "Lokale KLE".
-I denne fane kan du LOKALT redigere i de KLE numre der er sat fra det offentlige systemkatalog, samt tilføje LOKALE KLE.
-Overvej nøje om det er indsatsen værd, før I begynder at anvende lokal KLE-opmærkning.
+### Fanen lokale KLE
+
+Her vises KLE øverst i rubrikken "Nedarvede data fra systemkataloget". I denne rubrik kan du LOKALT redigere i de KLE numre der er sat fra det offentlige systemkatalog.
+I rubrikken "Lokalt tilknyttet opgaver" kan du tilføje LOKALE KLE til dit system - Overvej nøje om det er indsatsen værd, før I begynder at anvende lokal KLE-opmærkning.
 
 
 <img width="1725" height="849" alt="image" src="https://github.com/user-attachments/assets/fbab221c-610b-4735-a96b-bf04700da087" />
