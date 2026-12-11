@@ -71,6 +71,11 @@ Når du åbner et objekt fra oversigten, vil du se oplysninger om systemet. Bem�
 
 ## Oversigten IT Systemkatalog"
 
+Dette katalog indeholder alle systemer som medlemskommuner har eller har haft i anvendelse. Navngivning og et unikt ID-nummer sikrer at vi kan identificere systemer på tværs af kommuner, og være sikre på at vi taler om det samme system. 
+
+Åbner du et objekt fra oversigten, vil du få vist oplysninger vedrørende systemet. Dette er fælles data, som vedligeholdes af sekretariatet. 
+Hvis du opdager, at der er fejl i data i IT Systemkataloget, så meld det ind til Kitos-Sekretariatet på [info@kitos.dk](mailto:info@kitos.dk). Vi har alle et fælles ansvar for at data er opdateret.
+
 Det er muligt at **tilpasse visningen** af systemkataloget, dvs. eks. fjerne kolonner som ikke anvendes lokalt. Tryk på "Tilpas kolonner" i højre hjørne. Data slettes ikke. Det er kun visningen der redigeres. 
 Det er altid muligt at vende tilbage til standardopsætningen, ved at trykke på **GENDAN** knappen.
 
@@ -86,8 +91,7 @@ Man kan ligeledes gemme et filter ved at trykke på **GEM**. Et gemt filter frem
 ## Anvendelseshistorik<img width="1913" height="723" alt="Billede  Systemkatalog" src="https://github.com/user-attachments/assets/f3e82f9c-db86-4acf-aab4-56724c3239e7" />
 
 Når et system tages ud af anvendelse kan udvalgte data gemmes. se kategorien "Anvendelseshistorik".
-ner du et objekt fra oversigten, vil du få vist oplysninger vedrørende systemet. Dette er fælles data, som vedligeholdes af sekretariatet. 
-Hvis du opdager, at der er fejl i data i IT Systemkataloget, så meld det ind til Kitos-Sekretariatet på [info@kitos.dk](mailto:info@kitos.dk). Vi har alle et fælles ansvar for at data er opdateret.
+
 
 
 <img width="1841" height="746" alt="Billede  Systemoplysninger" src="https://github.com/user-attachments/assets/05f726c6-41ff-46db-951b-2884887d9db0" />
@@ -98,6 +102,8 @@ Hvis du opdager, at der er fejl i data i IT Systemkataloget, så meld det ind ti
 ## Oversigten Snitfladekatalog
 
 Snitfladekataloget viser en oversigt over alle centralt registrerede snitflader, samt de lokale snitflader, som er oprettet i jeres kommune.
+
+
 
 Af kolonnen **Udstillersystem** kan du sortere og filtrere efter det system, snitfladen vedrører, og på den måde er det let at finde den relevante snitflade.
 
