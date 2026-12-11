@@ -78,7 +78,7 @@ Hvis du opdager, at der er fejl i data i IT Systemkataloget, så meld det ind ti
 Det er muligt at **tilpasse visningen** af systemkataloget, dvs. eks. fjerne kolonner som ikke anvendes lokalt. Tryk på "Tilpas kolonner" i højre hjørne. Data slettes ikke. Det er kun visningen der redigeres. 
 Det er altid muligt at vende tilbage til standardopsætningen, ved at trykke på **GENDAN** knappen.
 
-Det er ikke muligt at gemme en lokale kommune standardopsætning i systemkataloget. Det kan man derimod i det lokale systemoverblik, og den lokale kontrakt- og databehandleroversigt.
+Det er ikke muligt at gemme en lokal kommune-standardopsætning i systemkataloget. Det kan man derimod i det lokale systemoverblik, og den lokale kontrakt- og databehandleroversigt.
 
 Hvis en bruger i systemkataloget rykker rundt på kolonnerne, så gemmer systemet automatisk den opsætning til brugeren. Trykker brugerne så på **GENDAN**, så gendannes standardopsætningen for brugeren.
 
@@ -87,9 +87,11 @@ Man kan ligeledes gemme et filter ved at trykke på **GEM**. Et gemt filter frem
 <img width="1918" height="468" alt="Billede  Genddan opsætning i systemkataloget" src="https://github.com/user-attachments/assets/e8dc8117-5ea6-4ab0-8c30-5e78dc312bc2" />
 
 
-## Anvendelseshistorik<img width="1913" height="723" alt="Billede  Systemkatalog" src="https://github.com/user-attachments/assets/f3e82f9c-db86-4acf-aab4-56724c3239e7" />
+## Oversigten Anvendelseshistorik<img width="1913" height="723" alt="Billede  Systemkatalog" src="https://github.com/user-attachments/assets/f3e82f9c-db86-4acf-aab4-56724c3239e7" />
 
-Når et system tages ud af anvendelse kan udvalgte data gemmes. Se kategorien "Anvendelseshistorik".
+Det er op til kommunen om man ønsker at gemme et overblik over systemer der er taget ud af anvendelse. Hvis man vælger at gemme historikken, så vil den fremgå her.
+
+Se kategorien "Anvendelseshistorik".
 
 
 
