@@ -54,7 +54,7 @@ I venstre kolonne "**Anvendes**" kan du se, om det pågældende system er taget 
 
 
 
-Der kan arbejdes med overblikket for at fremvise forskellige data. Fra oversigtens handlingsmenu kan du f.eks. få et overblik over systemejere:
+Der kan arbejdes med overblikket for at fremvise forskellige data. Fra oversigtens handlingsmenu kan du f.eks. finde systemer som har en specifik systemejer:
 
 
 
