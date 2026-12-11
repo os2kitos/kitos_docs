@@ -60,7 +60,6 @@ Der kan arbejdes med overblikket for at fremvise forskellige data. Fra oversigte
 
 <img width="1918" height="487" alt="Billede  Søg systemejer" src="https://github.com/user-attachments/assets/953afb2e-b66b-41ce-8abe-813a9fa5f479" />
 
-Nu vil du få vist kolonnen **Systemejer**, og du kan sortere og filtrere efter behov.
 
 Når du åbner et objekt fra oversigten, vil du se oplysninger om systemet. Bemærk at der skelnes mellem **lokal data** fra kommunen, som i selv kan redigere, og **Data fra systemkataloget** som er fælles data der vedligeholdes af sekretariatet.
 
@@ -90,7 +89,7 @@ Man kan ligeledes gemme et filter ved at trykke på **GEM**. Et gemt filter frem
 
 ## Anvendelseshistorik<img width="1913" height="723" alt="Billede  Systemkatalog" src="https://github.com/user-attachments/assets/f3e82f9c-db86-4acf-aab4-56724c3239e7" />
 
-Når et system tages ud af anvendelse kan udvalgte data gemmes. se kategorien "Anvendelseshistorik".
+Når et system tages ud af anvendelse kan udvalgte data gemmes. Se kategorien "Anvendelseshistorik".
 
 
 
