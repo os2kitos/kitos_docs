@@ -38,21 +38,17 @@ Hvis du ønsker at få tilføjet et system eller en snitflade, skal du kontakte 
 
 Systemer og snitflader kan være enten lokale eller offentlige – i Kitos kaldes det, at et system/snitflade har lokal eller offentlig synlighed.
 
-Meget specielle systemer som ikke har interesse for andre end netop jeres egen kommune, typisk systemer der er udviklet specielt til jer, skal oprettes som et lokalt system. Men det er absolut en undtagelse og de lokale systemer kan også kun oprettes af Kitos-Sekretariatet.
+Lokale systemer er systemer som ikke har interesse for andre end netop jeres egen kommune. Det er typisk systemer der er udviklet lokalt eller specielt til jer. 
 
 Tilsvarende kan snitflader være enten lokale eller offentlige. En lokal snitflade kan I selv oprette, men vil I have oprettet en offentlig snitflade, er det Kitos-Sekretariatet der opretter.
 
 ## Oversigten IT Systemer i "kommunenavn"
 
-Oversigten viser en liste over de systemer, som er taget i anvendelse i den enkelte kommune.
-
-Oplysningerne er lokale oplysninger, som kun i begrænset omfang deles med andre kommuner.
+Oversigten viser det lokale systemoverblik, dvs. en liste over de systemer, som er taget i anvendelse i den enkelte kommune. 
 
 Fra oversigtens handlingsmenu kan du vælge at få vist en bestemt systemrolle i oversigten, f.eks. hvis du skal bruge et overblik over systemejere:
 
-```text
-[INDSÆT BILLEDE HER]
-```
+<img width="1918" height="487" alt="Billede  Søg systemejer" src="https://github.com/user-attachments/assets/953afb2e-b66b-41ce-8abe-813a9fa5f479" />
 
 Nu vil du få vist kolonnen **Systemejer**, og du kan sortere og filtrere efter behov.
 
