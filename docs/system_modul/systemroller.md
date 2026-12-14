@@ -5,15 +5,18 @@ nav_order: 7
 parent: system modulet
 ---
 
-## Fanen Kontraktroller
-Her tilknyttes personer (Kitos-brugere i din organisation) til forretningsrollen kontraktroller på den pågældende kontrakt.
-Disse kontraktroller kan give skriverettigheder til den pågældende kontrakt, hvis det er en rolle med "SKRIV" rettighed.
+## Fanen Systemroller
 
-Hermed kan en bruger med "læse-rettighed" til kommunenens Kitos, få granuleret adgang ned til kun at omfatte en/flere specifikke kontrakter.
+Her tilknyttes personer (Kitos-brugere i din organisation) til forretningsrollen systemroller på det pågældende system.
+Disse Systemroller kan give skriverettigheder til det pågældende system, hvis det er en rolle med "SKRIV" rettighed.
+
+Hermed kan en bruger med "læse-rettighed" til kommunenens Kitos, få granuleret adgang ned til kun at omfatte en/flere specifikke systemer.
 
 Det er kommunens "Lokal admin" der styrer, hvilke roller der kan vælges her og hvilke roller der har skriv eller læs.
 
-<img width="1284" height="805" alt="image" src="https://github.com/user-attachments/assets/62d1eb89-9f20-4599-b51f-a06cb1b09b65" />
+
+<img width="2069" height="466" alt="image" src="https://github.com/user-attachments/assets/3ec8a212-3743-4797-9c56-416f2a37b20b" />
+
 
 
 <br>
