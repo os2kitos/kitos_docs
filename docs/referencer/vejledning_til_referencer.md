@@ -9,8 +9,6 @@ parent: Referencer
 
 Vejlending til hvordan man danner en reference fra sit IT-system, kontrakt eller databehandling i Kitos, til et eksternt system, som f.eks et ESDH system eller en almnidelig system reference.
 
-# Vejledning vedr. referencer
-
 
 ## Baggrund
 
