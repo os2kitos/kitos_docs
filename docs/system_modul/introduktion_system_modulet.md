@@ -33,6 +33,8 @@ Modulet består af fire dele. Hold musen ind over teksten "IT systemer". Herfra 
   <img width="1330" height="477" alt="Billede  Mouseover IT systemmodulet" src="https://github.com/user-attachments/assets/01b7d6bf-f125-4483-9d46-4d701ea79b7f" />
 
 <br>
+<br>
+<br>
 
 De to kataloger (**IT systemkatalog og Snitfladekatalog**) er fælles kataloger, som alle kommuner deler. Herfra kan system eller snitflade "tages i anvendelse" lokalt - og så vil de fremgå i det lokale overblik, dvs. i "IT systemer i "kommunenavn".
 Kategorierne beskrives kort nedenfor. Mere info finder du i strukturen til venstre.
