@@ -14,11 +14,11 @@ Her kan du se en vejledning til hvordan du eksporter en rapport fra Kitos til Ex
 
 <br>
 <br>
-Der er flere steder i Kitos, hvor man kan trække data ud i Excel. Hvilke data der udtrækkes og til hvilket formål er ikke det primære i denne vejledning. Her er det funktionaliteten vedr. udtræk, der er i fokus.
+Der er flere steder i Kitos, hvor man kan trække data ud i Excel. Hvilke data der udtrækkes og til hvilket formål er ikke det primære fokus i denne vejledning. Her er det funktionaliteten vedr. udtræk, der er i fokus.
 <br>
 <br>
 <br>
-Når du vil lave et Excel udtræk fra Kitos, trykke på du knappen ”Eksperter til Excel” (her eksempel fra IT systemer i anvendelse):
+Når du vil lave et Exceludtræk fra Kitos, skal du trykke på knappen ”Eksporter til Excel” (Her eksempel fra IT systemer i anvendelse):
 <br>
 <br>
 <br>
@@ -26,10 +26,10 @@ Når du vil lave et Excel udtræk fra Kitos, trykke på du knappen ”Eksperter 
 <br>
 <br>
 <br>
-Herefter kan du vælge, om du vil eksportere alle kolonner, eller kun de kolonner du har tilvalgt i oversigten.
+Herefter kan du vælge, om du vil eksportere alle kolonner, eller kun de kolonner, som du har tilvalgt i oversigten.
 <br>
 <br>
-Når du har valgt, genererer Kitos et excel-ark:
+Når du har valgt, genererer Kitos et Excelark:
 
 <br>
 <br>
@@ -39,7 +39,7 @@ Når du har valgt, genererer Kitos et excel-ark:
 <br>
 <br>
 <br>
-Dette kan du så arbejde videre med og fx sammenlægge flere ark, hvor du bruger IT systemets UUID som ”nøgle”. Kitos sekretariatet kan ikke vejlede i avanceret brug af Excel, så tag fat i en Excelexpert i egen kommune.
+Dette ark kan du så arbejde videre med og fx sammenlægge flere ark, hvor du bruger IT systemets UUID som ”nøgle”. Kitos sekretariatet kan ikke vejlede i avanceret brug af Excel, så tag fat i en superbruger i egen kommune.
 <br>
 <br>
 
@@ -47,7 +47,7 @@ Dette kan du så arbejde videre med og fx sammenlægge flere ark, hvor du bruger
 
 <br>
 <br>
-Via knappen "Eskporter" kan man åbne et GDPR overblik, som viser alle kolonnefelterne fra GDPR fanen i systemmodulet. 
+Via knappen "Eskporter" kan man åbne et GDPR-overblik, som viser alle kolonnefelterne fra GDPR-fanen i systemmodulet. 
 Dette overblik kan der filtreres og sorteres i, inden det eksporteres til Excel.
 <br>
 <br>
