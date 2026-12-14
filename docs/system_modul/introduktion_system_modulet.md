@@ -84,9 +84,11 @@ Hvis en bruger i systemkataloget rykker rundt på kolonnerne, så gemmer systeme
 
 Man kan ligeledes gemme et filter ved at trykke på **GEM**. Et gemt filter fremvises ved at trykke på **ANVEND** knappen og slettes på **SLET**.
 
+Lokaladministrator kan ikke forme en lokal kommune-standardopsætning for alle brugere i systemkataloget. Det kan man derimod i det lokale systemoverblik. Se punktet ** Lokale opsætninger**.
+
+
 <img width="1918" height="468" alt="Billede  Genddan opsætning i systemkataloget" src="https://github.com/user-attachments/assets/e8dc8117-5ea6-4ab0-8c30-5e78dc312bc2" />
 
-Lokaladministrator kan ikke forme en lokal kommune-standardopsætning for alle brugere i systemkataloget. Det kan man derimod i det lokale systemoverblik. Se punktet ** Lokale opsætninger**.
 
 
 
