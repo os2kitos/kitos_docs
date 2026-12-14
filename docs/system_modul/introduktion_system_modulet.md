@@ -92,15 +92,13 @@ Lokaladministrator kan ikke forme en lokal kommune-standardopsætning for alle b
 
 
 
-## Oversigten Anvendelseshistorik<img width="1913" height="723" alt="Billede  Systemkatalog" src="https://github.com/user-attachments/assets/f3e82f9c-db86-4acf-aab4-56724c3239e7" />
-
+## Oversigten Anvendelseshistorik
 Det er muligt at gemme et overblik over systemer der er taget ud af anvendelse. Hvis man vælger at gemme historikken, så vil den fremgå her. Dette kan fravælges.
 
 Se kategorien "Anvendelseshistorik".
 
 
-
-<img width="1841" height="746" alt="Billede  Systemoplysninger" src="https://github.com/user-attachments/assets/05f726c6-41ff-46db-951b-2884887d9db0" />
+<img width="1913" height="723" alt="Billede  Systemkatalog" src="https://github.com/user-attachments/assets/f3e82f9c-db86-4acf-aab4-56724c3239e7" />
 
 
 
