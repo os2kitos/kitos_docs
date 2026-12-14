@@ -1,5 +1,5 @@
 ---
-title: Lokal tilpasning af brugergrænsefladen
+title: Lokal tilpasning af brugergrænsefladen - VIDEO
 layout: default
 nav_order: 1
 parent: Lokale opsætninger og lokal admin settings
