@@ -42,7 +42,7 @@ Hvis du ønsker at få **tilføjet et system eller en snitflade**, skal du konta
 Systemer og snitflader kan være enten lokale eller offentlige – i Kitos kaldes det, at et system/snitflade har **lokal eller offentlig synlighed**. Lokale systemer er systemer som ikke har interesse for andre end netop jeres egen kommune. Det er typisk systemer der er udviklet lokalt eller specielt til jer. Tilsvarende kan snitflader være enten lokale eller offentlige. En lokal snitflade kan I selv oprette, men vil I have oprettet en offentlig snitflade, er det Kitos-Sekretariatet der opretter.
 
 
-## I. Oversigten IT Systemer i "kommunenavn"
+## I. Oversigten "IT Systemer i "kommunenavn""
 
 
 
@@ -63,7 +63,7 @@ Når du åbner et objekt fra oversigten, vil du se oplysninger om systemet. Bem�
 
 
 
-## II. Oversigten IT Systemkatalog"
+## II. Oversigten "IT Systemkatalog"
 
 Dette er det fælleskommunale systemkatalog, dvs. et katalog over alle systemer som mindst én af Kitos medlemskommuner har eller har haft i anvendelse. Navngivning og et unikt ID-nummer sikrer at vi kan identificere systemer på tværs af kommuner, og være sikre på at vi taler om det samme system. 
 
@@ -92,7 +92,7 @@ Lokaladministrator kan ikke forme en lokal kommune-standardopsætning for alle b
 
 
 
-## III. Oversigten Anvendelseshistorik
+## III. Oversigten "Anvendelseshistorik"
 Det er muligt at gemme et overblik over systemer der er taget ud af anvendelse. Hvis man vælger at gemme historikken, så vil den fremgå her. Dette kan fravælges.
 
 Se kategorien "Anvendelseshistorik".
@@ -104,7 +104,7 @@ Se kategorien "Anvendelseshistorik".
 
 
 
-## IV. Oversigten Snitfladekatalog
+## IV. Oversigten "Snitfladekatalog"
 
 Snitfladekataloget viser en oversigt over alle centralt registrerede snitflader, samt de lokale snitflader, som er oprettet i jeres kommune.
 
