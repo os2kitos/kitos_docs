@@ -16,4 +16,12 @@ Det er kommunens "Lokal admin" der styrer, hvilke roller der kan vælges her og 
 <img width="1284" height="805" alt="image" src="https://github.com/user-attachments/assets/62d1eb89-9f20-4599-b51f-a06cb1b09b65" />
 
 
----
+<br>
+
+Der er p.t. oprettet en række roller, som kan anvendes.
+
+Sekretariatet kan oprette flere roller hvis nødvendigt.
+
+Så mangler du en rolle, der passer til din kommune, kan du skrive til [info@kitos.dk](mailto:info@kitos.dk) – så får vi den oprettet asap.
+
+Du kan tilknytte en rolle og vælge den person i din organisation, der er ansvarlig - på samme måde, som du tilknytter roller i de øvrige moduler i Kitos.
