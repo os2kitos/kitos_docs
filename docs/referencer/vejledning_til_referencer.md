@@ -1,5 +1,5 @@
 ---
-title: Referencer
+title: Vejledning til referencer
 layout: default
 nav_order: 1
 parent: Referencer
