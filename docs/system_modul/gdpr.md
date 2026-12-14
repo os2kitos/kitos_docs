@@ -1,3 +1,12 @@
+---
+title: GDRP fanen
+layout: default
+nav_order: 3
+parent: System modulet
+---
+
+
+
 # GDPR
 
 I fanen **GDPR** kan du angive GDPR oplysninger for systemet.
