@@ -164,3 +164,5 @@ Oplysningen kan anvendes til at dokumentere, hvornår systemet senest er blevet 
 ### Noter
 
 Anvend feltet til supplerende oplysninger om webtilgængelighed, herunder eventuelle kendte udfordringer, planlagte forbedringer, dispensationsforhold eller referencer til yderligere dokumentation.
+
+
