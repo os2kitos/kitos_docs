@@ -1,3 +1,10 @@
+---
+title: Kontrakter og databehandling
+layout: default
+nav_order: 2
+parent: System modulet
+---
+
 ## Kontrakter
 
 I fanen **Kontrakter** kan du se en oversigt over de kontrakter i kontraktmodulet, som er tilknyttet det aktuelle IT-System.
