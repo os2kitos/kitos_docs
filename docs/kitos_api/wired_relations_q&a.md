@@ -4,14 +4,14 @@ layout: default
 nav_order: 3
 parent: Kitos Api
 ---
-Her kan du se en Q&A på Kitos datasamspil med ISMS systemet Wired Relations.
+Her kan du se en Q&A på Kitos datasamspil med ISMS systemet Cerivo.
 Denne opdateres løbende når der er ændringer, kontakt info@kitos.dk for opdateret samspil - Opdateret: 15-02.2025
 
 # KITOS – Q&A
 
 ## Hvilke oplysninger importeres fra Kitos
 
-Integrationen mellem Kitos og Cerivo er en envejsintegration fra Kitos til Wired Relations.
+Integrationen mellem Kitos og Cerivo er en envejsintegration fra Kitos til Cerivo.
 
 De felter som i dag er låst i Cerivo og trækkes over fra Kitos er følgende:
 
@@ -44,7 +44,7 @@ Systemansvarlige skal have standard-, superbruger- eller administrator-adgang fo
 
 ## Hvordan sættes integrationen til Kitos op?
 
-For at sætte integrationen op mellem KITOS og Wired Relations skal man bruge en API-bruger hos Kitos.
+For at sætte integrationen op mellem KITOS og Cerivo skal man bruge en API-bruger hos Kitos.
 
 I kan vælge:
 
@@ -79,7 +79,7 @@ Når integrationen er opsat:
 **Ansvarlig:** Bruger med administrator-adgang  
 **Gentagelse:** Hver måned / hver 3. måned / hver 6. måned  
 **Beskrivelse:**  
-Venligst kør importen fra Kitos til Wired Relations.  
+Venligst kør importen fra Kitos til Cerivo.  
 Gå til Tandhjulet → Integrationer → Kitos og tryk på "Importer".  
 Det tager et par minutter. Marker opgaven som udført bagefter.
 
@@ -87,14 +87,14 @@ Det tager et par minutter. Marker opgaven som udført bagefter.
 
 ## Når systemer/leverandører slettes i Kitos
 
-- Nye systemer og leverandører oprettet i Kitos bliver importeret til Wired Relations
-- **Slettede** systemer/leverandører i Kitos bliver **ikke** automatisk slettet i Wired Relations
+- Nye systemer og leverandører oprettet i Kitos bliver importeret til Cerivo
+- **Slettede** systemer/leverandører i Kitos bliver **ikke** automatisk slettet i Cerivo
 
 > Dette er for at bevare data og undgå tab af berigede oplysninger.
 
 ### Sådan identificerer du slettede systemer/leverandører
 
-- Gå til oversigten i Wired Relations
+- Gå til oversigten i Cerivo
 - Sortér efter kolonnen **“Opdateret”**
 - Systemer/leverandører med ældre datoer end sidste import er sandsynligvis slettet i Kitos
 
@@ -107,17 +107,17 @@ Det tager et par minutter. Marker opgaven som udført bagefter.
 
 ## Forbindelse mellem system og leverandør
 
-- En leverandør kobles til et system i Wired Relations, hvis de er forbundet via en kontrakt i Kitos
+- En leverandør kobles til et system i Cerivo, hvis de er forbundet via en kontrakt i Kitos
 - Ikke alle kommuner bruger kontrakt-funktionaliteten i Kitos
 
 - <img width="1782" height="818" alt="wired 3" src="https://github.com/user-attachments/assets/953e80f4-3779-47b4-8eb4-5918032195d0" />
 
 ### Valgmulighed
 
-- Vælg om forbindelsen skal styres via Kitos eller oprettes manuelt i Wired Relations
+- Vælg om forbindelsen skal styres via Kitos eller oprettes manuelt i Cerivo.
 - Under Kitos-integrationen (samme sted som "Importer") kan I vælge, hvor leverandør-feltet styres
 
-> Hvis I ønsker at skifte til manuel styring i Wired Relations, hjælper vi gerne med indstillingerne.
+> Hvis I ønsker at skifte til manuel styring i Cerivo, hjælper vi gerne med indstillingerne.
 >
 > 
 
@@ -129,8 +129,8 @@ Det tager et par minutter. Marker opgaven som udført bagefter.
 
 > Beslutningen om hvor leverandør-feltet styres bør være **relativt permanent**
 
-- Hvis feltet beriges i Wired Relations og senere skiftes til Kitos, vil data blive **overskrevet**
-- Information udfyldt i Wired Relations vil gå tabt
+- Hvis feltet beriges i Cerivo og senere skiftes til Kitos, vil data blive **overskrevet**
+- Information udfyldt i Cerivo vil gå tabt
 
 ### Anbefaling
 
