@@ -65,7 +65,7 @@ Når du åbner et objekt fra oversigten, vil du se oplysninger om systemet. Bem�
 
 ## II. Oversigten IT Systemkatalog"
 
-Dette katalog indeholder alle systemer som medlemskommuner har eller har haft i anvendelse. Navngivning og et unikt ID-nummer sikrer at vi kan identificere systemer på tværs af kommuner, og være sikre på at vi taler om det samme system. 
+Dette er det fælleskommunale systemkatalog, dvs. et katalog over alle systemer som mindst én af Kitos medlemskommuner har eller har haft i anvendelse. Navngivning og et unikt ID-nummer sikrer at vi kan identificere systemer på tværs af kommuner, og være sikre på at vi taler om det samme system. 
 
 I venstre kolonne "**Anvendes**" kan du se, om det pågældende system er taget i anvendelse i jeres kommune.
 
