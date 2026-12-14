@@ -13,13 +13,6 @@ Her kan du se en vejledende introduktion til IT-system modulet i OS2Kitos
 
 IT-Systemmodulet er det centrale modul i Kitos.
 
-
-<img width="1330" height="477" alt="Billede  Mouseover IT systemmodulet" src="https://github.com/user-attachments/assets/22549c4b-d673-4567-91e3-a0087d1fb483" />
-
-
-
-
-
 Modulet består af fire dele. Hold musen ind over teksten "IT systemer". Herfra kan du klikke på en af følgende:
 
 **I. Oversigten IT Systemer i "kommunenavn"**  
@@ -34,7 +27,11 @@ Modulet består af fire dele. Hold musen ind over teksten "IT systemer". Herfra 
 **IV. Et Snitfladekatalog**  
   Det samlede katalog med alle snitflader
 
-De to kataloger (IT systemkatalog og Snitfladekatalog) er fælles kataloger, som alle kommuner deler. Herfra kan system eller snitflade "tages i anvendelse" lokalt - og så vil de fremgå i det lokale overblik, dvs. i "IT systemer i "kommunenavn".
+
+  <img width="1330" height="477" alt="Billede  Mouseover IT systemmodulet" src="https://github.com/user-attachments/assets/01b7d6bf-f125-4483-9d46-4d701ea79b7f" />
+
+
+De to kataloger (**IT systemkatalog og Snitfladekatalog**) er fælles kataloger, som alle kommuner deler. Herfra kan system eller snitflade "tages i anvendelse" lokalt - og så vil de fremgå i det lokale overblik, dvs. i "IT systemer i "kommunenavn".
 Kategorierne beskrives kort nedenfor. Mere info finder du i strukturen til venstre.
 
 
