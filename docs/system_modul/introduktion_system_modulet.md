@@ -61,12 +61,12 @@ Der kan arbejdes med overblikket for at fremvise forskellige data. Fra oversigte
 Lokaladministrator kan forme **lokal opsætning** af det lokale systemoverblik. Se mere under punktet af samme navn.
 
 Når du åbner et objekt fra oversigten, vil du se oplysninger om systemet. Bemærk at der skelnes mellem **lokal data** fra kommunen, som i selv kan redigere, og **Data fra systemkataloget** som er fælles data der vedligeholdes af sekretariatet.
-
-
+<br>
+<br>
 <img width="1915" height="782" alt="Billede  Lokal data vs fælles" src="https://github.com/user-attachments/assets/c0efc452-68f1-4715-afe0-ccb01693a520" />
 
 <br>
-
+<br>
 ## II. Oversigten "IT Systemkatalog"
 
 Dette er det fælleskommunale systemkatalog, dvs. et katalog over alle systemer som mindst én af Kitos medlemskommuner har eller har haft i anvendelse. Navngivning og et unikt ID-nummer sikrer at vi kan identificere systemer på tværs af kommuner, og være sikre på at vi taler om det samme system. 
