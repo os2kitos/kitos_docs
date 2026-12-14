@@ -34,49 +34,50 @@ I venstremenuen kan du navigere mellem de forskellige faner hvor der kan tilføj
 - Advis
 - Lokale referencer
 
+Billedet illustrerer hvordan fanerne vises i venstre side af skærmen. Bemærk her, at det er muligt for kommunens lokaladministrator at skjule felter og faner, hvis man ikke har behov for alle indtastningsfelter i Kitos. Læs mere under **Lokale opsætninger**.
+
 <img width="376" height="955" alt="image" src="https://github.com/user-attachments/assets/ca76d0f5-d0f8-4f39-ad79-006d23da2975" />
 
 
-Bemærk her, at det er muligt for kommunens lokaladministrator at skjule felter og faner, hvis man ikke har behov for alle indtastningsfelter i Kitos.
 
 ---
 
-# Systemforsiden
+# Fanen "Systemforside"
 Her er en række lokale felter, hvor man kan indtaste informationer, der er specifikke for din kommunes anvendelse af systemet.
 Disse felter er inddelt i rubrikker, som beskrives herunder.
 
 <img width="1310" height="1211" alt="image" src="https://github.com/user-attachments/assets/c572e5bf-6e52-4bb1-b00c-577d5080d394" />
 
 
-## System information
+## Systeminformation
 
 
 
-### Systemnavn (lokalt)
+### Feltet "Systemnavn" (lokalt)
 
 Angiv det lokale navn eller kaldenavn, som systemet er kendt under i organisationen. Dette kan anvendes, hvis systemet benævnes anderledes end det officielle systemnavn.
 
-### Systemnavn ID (lokalt)
+### Feltet "Systemnavn ID" (lokalt)
 
 Angiv et lokalt ID, registreringsnummer eller anden intern reference, som anvendes til at identificere systemet i organisationen.
 
-### Version
+### Feltet "Version"
 
 Angiv den version af systemet, som kommunen benytter. Oplysningen kan være relevant i forbindelse med support, ændringshåndtering og dokumentation.
 
-### Tekniske systemtyper
+### Feltet "Tekniske systemtyper"
 
 Angiv hvilken teknisk kategori systemet tilhører.
 
-### IT-systemet driftes
+### "Feltet "IT-systemet driftes"
 
 Angiv hvor systemet driftes, f.eks. hos leverandøren (eksternt), i kommunens eget datacenter (on-premise) eller i en hybrid løsning.
 
-### Antal brugere
+### Feltet "Antal brugere"
 
 Angiv det omtrentlige antal brugere af systemet i kommunen. Oplysningen registreres i intervaller.
 
-### Klassifikation af data i systemet
+### Feltet "Klassifikation af data i systemet"
 
 Angiv systemets dataklassifikation i henhold til kommunens informationssikkerhedspolitik og gældende retningslinjer for informationssikkerhed.
 
@@ -84,21 +85,21 @@ Hvilken type af data håndteres i systemet.
 
 Registrering af disse oplysninger kan bruges til at definere et sikkerhedsniveau for informationssikkerheden på systemet.
 
-### Indeholder AI-teknologi
+### Feltet "Indeholder AI-teknologi"
 
 Angiv om systemet anvender AI-teknologi (kunstig intelligens) som en del af funktionaliteten.
 
-### Licens- og kodegrundlag
+### Feltet "Licens- og kodegrundlag"
 
 Angiv systemets licens- eller kodegrundlag, f.eks. Open Source, proprietær software eller en specifik teknologiplatform.
 
-### Systemets overordnede formål
+### Feltet "Systemets overordnede formål"
 
 Beskriv kort systemets formål og anvendelse i organisationen.
 
 Feltet er begrænset til 1.000 tegn, da KITOS ikke er et dokumentbærende system.
 
-### Note
+### Feltet "Note"
 
 Anvend feltet til supplerende oplysninger eller bemærkninger, som ikke naturligt registreres i de øvrige felter.
 
@@ -108,19 +109,19 @@ Anvend feltet til supplerende oplysninger eller bemærkninger, som ikke naturlig
 
 Systemkritikalitet beskriver, hvor kritisk et system er for organisationens opgaveløsning, drift og efterlevelse af lovgivningsmæssige krav.
 
-### Forretningskritisk system
+### Feltet "Forretningskritisk system"
 
 Angiv om systemet er forretningskritisk for organisationen.
 
 Et forretningskritisk system understøtter centrale arbejdsprocesser, hvor nedbrud eller utilgængelighed vil have væsentlig betydning for organisationens drift.
 
-### Samfundskritisk system
+### Feltet "Samfundskritisk system"
 
 Angiv om systemet er samfundskritisk i henhold til NIS2-lovgivningen.
 
 Oplysningen kan anvendes til at identificere systemer, der understøtter kritiske eller vigtige tjenester.
 
-### Kritikalitet
+### Feltet "Kritikalitet"
 
 Angiv systemets kritikalitet ud fra organisationens egen vurdering.
 
@@ -128,11 +129,11 @@ Der kan anvendes forskellige scoringsmodeller, som administreres af Lokal Admin.
 
 **Bemærk:** K1-K4-skalaen følger SKI's scoringsmodel for kritikalitet og anbefalinger fra KL.
 
-### Reference for kritikalitetsvurdering
+### Feltet "Reference for kritikalitetsvurdering"
 
 Angiv en reference eller et link til den dokumentation, analyse eller vurdering, som ligger til grund for systemets kritikalitetsniveau.
 
-### Systemkritikalitet sidst opdateret
+### Feltet "Systemkritikalitet sidst opdateret"
 
 Viser datoen for den seneste ændring af oplysningerne i rubrikken **"Systemkritikalitet"**.
 
@@ -141,21 +142,21 @@ Oplysningen kan anvendes til opfølgning og periodisk revision af vurderingen.
 
 ## Systemanvendelse
 
-### Taget i anvendelse af
+### Feltet "Taget i anvendelse af"
 
 Viser hvilken bruger i din organisation der har taget systemet i anvendelse fra systemkataloget.
 
-### Ibrugtagningsdato
+### Feltet "Ibrugtagningsdato"
 
 Angiv datoen for, hvornår systemet blev taget i anvendelse af organisationen.
 
-### Slutdato for anvendelse
+### Feltet "Slutdato for anvendelse"
 
 Angiv datoen for, hvornår systemet ikke længere anvendes.
 
 Når et system udfases, kan slutdatoen bruges til dokumentation og opfølgning på afviklingsaktiviteter.
 
-### Livscyklus
+### Feltet "Livscyklus"
 
 Angiv hvor i systemets livscyklus systemet befinder sig.
 
@@ -167,17 +168,17 @@ Dette felt har relation til og påvirker systemets status.
 - I drift - **AKTIVT**
 - Under udfasning - **AKTIVT**
 
-### Status
+### Feltet "Status"
 
 Viser om systemet er **AKTIVT** eller **IKKE AKTIVT**.
 
 Hvis systemet er markeret som **IKKE AKTIVT**, kan du holde markøren over statusindikatoren for at se årsagen til, at systemet ikke længere betragtes som aktivt.
 
-### Sidst redigeret (bruger)
+### Feltet "Sidst redigeret (bruger)"
 
 Viser navnet på den bruger, som senest har foretaget ændringer i systemregistreringen.
 
-### Sidst redigeret (dato)
+### Feltet "Sidst redigeret (dato)"
 
 Viser dato for den seneste ændring på systemregistreringen.
 
