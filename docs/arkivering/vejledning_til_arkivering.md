@@ -12,6 +12,8 @@ Her kan du se en vejledning og information omkring fanen arkivering.
 Denne vejledning er udarbejdet i samarbejde med arkivarer i 2023.
 
 Den er sidst rettet til i dec 2026 af ANH1.
+<br>
+<br>
 
 ## Fanen ”Arkivering”
 
