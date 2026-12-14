@@ -98,7 +98,8 @@ Det er muligt at gemme et overblik over systemer der er taget ud af anvendelse. 
 Se kategorien "Anvendelseshistorik".
 
 
-<img width="1913" height="723" alt="Billede  Systemkatalog" src="https://github.com/user-attachments/assets/f3e82f9c-db86-4acf-aab4-56724c3239e7" />
+<img width="1570" height="505" alt="Billede  Anvendelseshistorik" src="https://github.com/user-attachments/assets/8423e379-af4b-4177-9f8f-cec74e087ed9" />
+
 
 
 
