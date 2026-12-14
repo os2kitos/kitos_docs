@@ -14,7 +14,8 @@ Her kan du se en vejledende introduktion til IT-system modulet i OS2Kitos
 IT-Systemmodulet er det centrale modul i Kitos.
 
 
-<img width="1844" height="142" alt="Billede  IT systemer" src="https://github.com/user-attachments/assets/e9f0c021-4003-4233-9bc3-b8cc1d272239" />
+<img width="1330" height="477" alt="Billede  Mouseover IT systemmodulet" src="https://github.com/user-attachments/assets/22549c4b-d673-4567-91e3-a0087d1fb483" />
+
 
 
 
