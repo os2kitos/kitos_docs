@@ -165,4 +165,21 @@ Oplysningen kan anvendes til at dokumentere, hvornår systemet senest er blevet 
 
 Anvend feltet til supplerende oplysninger om webtilgængelighed, herunder eventuelle kendte udfordringer, planlagte forbedringer, dispensationsforhold eller referencer til yderligere dokumentation.
 
+## Fjern anvendelse - Anvendelseshistorik
 
+Når du klikker **"Fjern anvendelse"** kan man enten vælge at bekræfte og nedlægge systemet og slette alt tilhørende data eller vælge at gemme udvalgt **"anvendelseshistorik"** på systemet.
+
+Følgende anvendelseshistorik kan gemmes på systemet, hvis det aktivt vælges:
+
+- Ibrugtagningsdata: Udfyldes automatisk af systemet
+- Udfasningsdato: Den dag systemet udfases af kommunen
+- Navngivning på ESDH-Sag – Sagens navn
+- Kommentar – Frit tekst felt
+- Arkiveringsnavn – Fastlåst navn på systemet den dag det blev taget ud af anvendelse
+- Lokalt systemnavn – Hvis kommunen har angivet et lokalt systemnavn
+- Lokalt systemnavn ID – Hvis kommunen har angivet et lokalt systemnavn
+- Nuværende systemnavn – Dette navn holdes opdateret via systemkataloget
+- Udfaset af: Hvem har taget system ud af anvendelse og bevaret historikken
+- Referencer/link – Der kan tilføjes flere links
+
+*Se også vejledingen omkring anvendelseshistorik - Find den i menuen til venste*
