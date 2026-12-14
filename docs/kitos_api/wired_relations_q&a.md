@@ -1,5 +1,5 @@
 ---
-title: Wired Relations Q&A
+title: Cerivo Q&A
 layout: default
 nav_order: 3
 parent: Kitos Api
@@ -11,13 +11,13 @@ Denne opdateres løbende når der er ændringer, kontakt info@kitos.dk for opdat
 
 ## Hvilke oplysninger importeres fra Kitos
 
-Integrationen mellem Kitos og Wired Relations er en envejsintegration fra Kitos til Wired Relations.
+Integrationen mellem Kitos og Cerivo er en envejsintegration fra Kitos til Wired Relations.
 
-De felter som i dag er låst i Wired Relations og trækkes over fra Kitos er følgende:
+De felter som i dag er låst i Cerivo og trækkes over fra Kitos er følgende:
 
 ### Systemer
 
-| Kitos                | Wired Relations         |
+| Kitos                | Cerivo         |
 |----------------------|--------------------------|
 | IT system            | System navn              |
 | Beskrivelse          | Beskrivelse              |
@@ -28,16 +28,16 @@ De felter som i dag er låst i Wired Relations og trækkes over fra Kitos er fø
 
 ### Leverandører
 
-| Kitos                | Wired Relations         |
+| Kitos                | Cerivo         |
 |----------------------|--------------------------|
 | Leverandør           | Systemer → Kontrakter → Leverandør |
 | Databehandler        | Databehandling → Forside → Databehandler |
 | Kontraktejer         | Kontrakter → Kontraktroller → Kontraktejer |
 | Ansvarlig person ⚠   |                          |
 
-⚠ Personer kan kun synkroniseres fra Kitos til Wired Relations, såfremt de er oprettet som brugere i Wired Relations.  
-ℹ Hvis flere personer er angivet som systemansvarlig eller systemejer i Kitos, vil kun den første (øverst i oversigten) blive overført til Wired Relations.  
-🗒 Kun brugere med begrænset adgang og rollen som systemejer kan se systemer i Wired Relations.  
+⚠ Personer kan kun synkroniseres fra Kitos til Cerivo, såfremt de er oprettet som brugere i Cerivo.  
+ℹ Hvis flere personer er angivet som systemansvarlig eller systemejer i Kitos, vil kun den første (øverst i oversigten) blive overført til Cerivo.  
+🗒 Kun brugere med begrænset adgang og rollen som systemejer kan se systemer i Cerivo.  
 Systemansvarlige skal have standard-, superbruger- eller administrator-adgang for at se deres tildelte systemer.
 
 ---
