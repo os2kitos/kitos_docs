@@ -18,9 +18,6 @@ Den er rettet til i dec 2026 af ANH1
 I fanen ”Arkivering” kan der registreres data om hvordan et IT-system arkiveres og hvordan. Fanen tilgås fra kommunens systemoverblik – åbn et system og find ”Arkivering” i venstre side af skærmen:
 <br>
 <br>
-
-<img width="1912" height="782" alt="Billede  Arkivering data fra IT systemkataloget" src="https://github.com/user-attachments/assets/814cce3c-a381-49f2-9df8-70fe2dd4b82e" />
-<br>
 <br>
 Bemærk, at der skelnes mellem **Lokal data** og **Data fra IT Systemkataloget**.
 <br>
