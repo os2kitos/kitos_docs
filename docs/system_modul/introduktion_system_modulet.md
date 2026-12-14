@@ -9,7 +9,7 @@ Her kan du se en vejledende introduktion til IT-system modulet i OS2Kitos
 
 # Introduktion til modulet IT-systemer
 
-*Sidst rettet – 11.12-26 - ABH*
+*Sidst rettet – 11.12-26 - ANH1*
 
 IT-Systemmodulet er det centrale modul i Kitos.
 
