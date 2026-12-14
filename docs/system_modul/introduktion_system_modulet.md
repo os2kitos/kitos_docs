@@ -46,13 +46,6 @@ Systemer og snitflader kan være enten lokale eller offentlige – i Kitos kalde
 
 
 Oversigten viser det lokale systemoverblik, dvs. en liste over de systemer, som er taget i anvendelse i den enkelte kommune. 
-I venstre kolonne "**Anvendes**" kan du se, om det pågældende system er taget i anvendelse i jeres kommune.
-
-
-<img width="1913" height="723" alt="Billede  Systemkatalog" src="https://github.com/user-attachments/assets/e16bd6c5-f472-4d53-8cbe-b75b2a1c8621" />
-
-
-
 
 Der kan arbejdes med overblikket for at fremvise forskellige data. Fra oversigtens handlingsmenu kan du f.eks. finde systemer som har en specifik systemejer:
 
@@ -60,6 +53,7 @@ Der kan arbejdes med overblikket for at fremvise forskellige data. Fra oversigte
 
 <img width="1918" height="487" alt="Billede  Søg systemejer" src="https://github.com/user-attachments/assets/953afb2e-b66b-41ce-8abe-813a9fa5f479" />
 
+Lokaladministrator kan forme **lokal opsætning** af det lokale systemoverblik. Se mere under punktet af samme navn.
 
 Når du åbner et objekt fra oversigten, vil du se oplysninger om systemet. Bemærk at der skelnes mellem **lokal data** fra kommunen, som i selv kan redigere, og **Data fra systemkataloget** som er fælles data der vedligeholdes af sekretariatet.
 
@@ -72,13 +66,18 @@ Når du åbner et objekt fra oversigten, vil du se oplysninger om systemet. Bem�
 
 Dette katalog indeholder alle systemer som medlemskommuner har eller har haft i anvendelse. Navngivning og et unikt ID-nummer sikrer at vi kan identificere systemer på tværs af kommuner, og være sikre på at vi taler om det samme system. 
 
+I venstre kolonne "**Anvendes**" kan du se, om det pågældende system er taget i anvendelse i jeres kommune.
+
+
+<img width="1913" height="723" alt="Billede  Systemkatalog" src="https://github.com/user-attachments/assets/e16bd6c5-f472-4d53-8cbe-b75b2a1c8621" />
+
 Åbner du et objekt fra oversigten, vil du få vist oplysninger vedrørende systemet. Dette er fælles data, som vedligeholdes af sekretariatet. 
 Hvis du opdager, at der er fejl i data i IT Systemkataloget, så meld det ind til Kitos-Sekretariatet på [info@kitos.dk](mailto:info@kitos.dk). Vi har alle et fælles ansvar for at data er opdateret.
 
-Det er muligt at **tilpasse visningen** af systemkataloget, dvs. eks. fjerne kolonner som ikke anvendes lokalt. Tryk på "Tilpas kolonner" i højre hjørne. Data slettes ikke. Det er kun visningen der redigeres. 
+Det er muligt at **tilpasse visningen** af systemkataloget, dvs. eks. fjerne kolonner. Tryk på "Tilpas kolonner" i højre hjørne. Data slettes ikke. Det er kun visningen der redigeres. 
 Det er altid muligt at vende tilbage til standardopsætningen, ved at trykke på **GENDAN** knappen.
 
-Det er ikke muligt at gemme en lokal kommune-standardopsætning i systemkataloget. Det kan man derimod i det lokale systemoverblik, og den lokale kontrakt- og databehandleroversigt.
+
 
 Hvis en bruger i systemkataloget rykker rundt på kolonnerne, så gemmer systemet automatisk den opsætning til brugeren. Trykker brugerne så på **GENDAN**, så gendannes standardopsætningen for brugeren.
 
@@ -86,10 +85,13 @@ Man kan ligeledes gemme et filter ved at trykke på **GEM**. Et gemt filter frem
 
 <img width="1918" height="468" alt="Billede  Genddan opsætning i systemkataloget" src="https://github.com/user-attachments/assets/e8dc8117-5ea6-4ab0-8c30-5e78dc312bc2" />
 
+Lokaladministrator kan ikke forme en lokal kommune-standardopsætning for alle brugere i systemkataloget. Det kan man derimod i det lokale systemoverblik. Se punktet ** Lokale opsætninger**.
+
+
 
 ## Oversigten Anvendelseshistorik<img width="1913" height="723" alt="Billede  Systemkatalog" src="https://github.com/user-attachments/assets/f3e82f9c-db86-4acf-aab4-56724c3239e7" />
 
-Det er op til kommunen om man ønsker at gemme et overblik over systemer der er taget ud af anvendelse. Hvis man vælger at gemme historikken, så vil den fremgå her.
+Det er muligt at gemme et overblik over systemer der er taget ud af anvendelse. Hvis man vælger at gemme historikken, så vil den fremgå her. Dette kan fravælges.
 
 Se kategorien "Anvendelseshistorik".
 
