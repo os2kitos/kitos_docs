@@ -21,16 +21,16 @@ IT-Systemmodulet er det centrale modul i Kitos.
 
 Modulet består af fire dele. Hold musen ind over teksten "IT systemer". Herfra kan du klikke på en af følgende:
 
-- **Oversigten IT Systemer i "kommunenavn"**  
+**I. Oversigten IT Systemer i "kommunenavn"**  
   Oversigten over hvilke systemer der er taget i anvendelse i kommunen
 
-- **Anvendelseshistorik**  
+**II. Anvendelseshistorik**  
   Kommunens tidligere anvendte systemer
 
-- **Et IT Systemkatalog**  
+**III. Et IT Systemkatalog**  
   Det samlede katalog med alle IT-Systemer
 
-- **Et Snitfladekatalog**  
+**IV. Et Snitfladekatalog**  
   Det samlede katalog med alle snitflader
 
 De to kataloger (IT systemkatalog og Snitfladekatalog) er fælles kataloger, som alle kommuner deler. Herfra kan system eller snitflade "tages i anvendelse" lokalt - og så vil de fremgå i det lokale overblik, dvs. i "IT systemer i "kommunenavn".
@@ -42,7 +42,7 @@ Hvis du ønsker at få **tilføjet et system eller en snitflade**, skal du konta
 Systemer og snitflader kan være enten lokale eller offentlige – i Kitos kaldes det, at et system/snitflade har **lokal eller offentlig synlighed**. Lokale systemer er systemer som ikke har interesse for andre end netop jeres egen kommune. Det er typisk systemer der er udviklet lokalt eller specielt til jer. Tilsvarende kan snitflader være enten lokale eller offentlige. En lokal snitflade kan I selv oprette, men vil I have oprettet en offentlig snitflade, er det Kitos-Sekretariatet der opretter.
 
 
-## Oversigten IT Systemer i "kommunenavn"
+## I. Oversigten IT Systemer i "kommunenavn"
 
 
 
@@ -63,7 +63,7 @@ Når du åbner et objekt fra oversigten, vil du se oplysninger om systemet. Bem�
 
 
 
-## Oversigten IT Systemkatalog"
+## II. Oversigten IT Systemkatalog"
 
 Dette katalog indeholder alle systemer som medlemskommuner har eller har haft i anvendelse. Navngivning og et unikt ID-nummer sikrer at vi kan identificere systemer på tværs af kommuner, og være sikre på at vi taler om det samme system. 
 
@@ -92,7 +92,7 @@ Lokaladministrator kan ikke forme en lokal kommune-standardopsætning for alle b
 
 
 
-## Oversigten Anvendelseshistorik
+## III. Oversigten Anvendelseshistorik
 Det er muligt at gemme et overblik over systemer der er taget ud af anvendelse. Hvis man vælger at gemme historikken, så vil den fremgå her. Dette kan fravælges.
 
 Se kategorien "Anvendelseshistorik".
@@ -104,7 +104,7 @@ Se kategorien "Anvendelseshistorik".
 
 
 
-## Oversigten Snitfladekatalog
+## IV. Oversigten Snitfladekatalog
 
 Snitfladekataloget viser en oversigt over alle centralt registrerede snitflader, samt de lokale snitflader, som er oprettet i jeres kommune.
 
