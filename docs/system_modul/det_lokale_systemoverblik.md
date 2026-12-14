@@ -231,7 +231,7 @@ Følgende anvendelseshistorik kan gemmes på systemet, hvis det aktivt vælges:
 
 ---
 
-# Kontrakter
+## Kontrakter
 
 I fanen **Kontrakter** kan du se en oversigt over de kontrakter i kontraktmodulet, som er tilknyttet det aktuelle IT-System.
 
@@ -247,7 +247,7 @@ Hvis du vil vide mere om, hvordan kontrakter registreres, kan du finde yderliger
 
 ---
 
-# Databehandling
+## Databehandling
 
 I fanen **Databehandling** kan du se en oversigt over de databehandlingsregistreringer, der er lavet i Databehandlingsmodulet, som er tilknyttet det aktuelle IT-System.
 
@@ -354,6 +354,8 @@ I denne rubrik dokumenteres slettefrister, sletteprocedurer, ansvar og udført k
 Samlet giver funktionaliteten kommunen mulighed for at skabe et centralt overblik over, hvordan personoplysninger slettes i kommunens systemer, hvem der har ansvaret for sletningen, hvilke frister der gælder, og om sletningen løbende bliver kontrolleret og dokumenteret.
 
 Dette styrker kommunens mulighed for at efterleve kravene til sletning af personoplysninger og dokumentere praksis over for ledelse, revision og tilsynsmyndigheder.
+
+
 
 # Fanen systemroller
 
