@@ -17,7 +17,7 @@ Den er sidst rettet til i dec 2026 af ANH1.
 
 ## Fanen ”Arkivering”
 
-I fanen ”Arkivering” kan der registreres data om hvordan et IT-system arkiveres og hvordan. 
+I fanen ”Arkivering” kan der registreres data om hvordan et IT-system arkiveres og hvor ofte. 
 <br>
 Fanen tilgås fra kommunens systemoverblik – åbn et system og find ”Arkivering” i venstre side af skærmen:
 <br>
