@@ -6,9 +6,9 @@ parent: Databehandling modulet
 ---
 ## Fanen Tilsyn
 
-### Tilsynsmulighed
+### Interval
 
-Hvilken type revisionsrapport modtager kommunen fra databehandleren kombineret med hvilke yderligere tilsyn kommunen kan gøre sig.
+
 
 ### Bemærkning
 
