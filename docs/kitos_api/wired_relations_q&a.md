@@ -75,7 +75,7 @@ Når integrationen er opsat:
 
 ### Forslag til tilbagevendende opgave
 
-**Titel:** Kitos import til Wired Relations  
+**Titel:** Kitos import til Cerivo  
 **Ansvarlig:** Bruger med administrator-adgang  
 **Gentagelse:** Hver måned / hver 3. måned / hver 6. måned  
 **Beskrivelse:**  
@@ -134,7 +134,7 @@ Det tager et par minutter. Marker opgaven som udført bagefter.
 
 ### Anbefaling
 
-- Undgå at skifte frem og tilbage mellem Kitos og Wired Relations
+- Undgå at skifte frem og tilbage mellem Kitos og Cerivo
 - Kontakt os gerne for afklaring, hvis I er i tvivl
 
 
