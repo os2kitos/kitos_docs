@@ -28,12 +28,13 @@ Når du har valgt, genererer Kitos et excel-ark:
 
 Dette kan du så arbejde videre med og fx sammenlægge flere ark, hvor du bruger IT systemets UUID som ”nøgle”. Kitos sekretariatet kan ikke vejlede i avanceret brug af Excel, så tag fat i en Excel expert i egen kommune.
 
-Der er et enkelt sted i Kitos, hvor dataudtrækket ikke sker til en Excel fil, men til en CSV fil. Det er i oversigten over IT systemer i anvendelse, hvor man kan udtrække GDPR data:
+# GDPR rapporter
+
+Via knappen "Eskporter" kan man åbne et GDPR overblik, som viser alle kolonnefelterne fra GDPR fanen i systemmodulet. 
+Dette overblik kan der filtreres og sorteres i, inden det eksporteres til Excel.
 
 ```text
 [INDSÆT BILLEDE HER]
 ```
 
-Selvom der specifikt står Exporter GDPR data til Excel, så er det er CSV fil, der dannes.
 
-Se mere i vejledning ”Konvertering af CSV fil til Excel” om, hvordan en CSV fil konverteres til en Excel fil.
