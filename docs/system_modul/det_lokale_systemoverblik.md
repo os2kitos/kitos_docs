@@ -15,7 +15,6 @@ Her følger vejledning til dit lokale systemoverblik
 {:toc}
 
 
-
 # Det lokale systemoverblik
 
 Når et system er taget i anvendelse fra systemkataloget, tilføjes det automatisk til den lokale liste over dine IT-systemer - Det lokale systemoverblik.
