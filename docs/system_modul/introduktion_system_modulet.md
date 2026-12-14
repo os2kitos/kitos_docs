@@ -121,6 +121,8 @@ Se kategorien "Anvendelseshistorik".
 
 Snitfladekataloget viser en oversigt over alle centralt registrerede snitflader, samt de lokale snitflader, som er oprettet i jeres kommune.
 
+<div style="height: 30px;"></div>
+
 
 
 Af kolonnen **Udstillersystem** kan du sortere og filtrere efter det system, snitfladen vedrører, og på den måde er det let at finde den relevante snitflade.
