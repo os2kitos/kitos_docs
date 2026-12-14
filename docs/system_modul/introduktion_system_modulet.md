@@ -44,6 +44,7 @@ Hvis du ønsker at få **tilføjet et system eller en snitflade**, skal du konta
 
 Systemer og snitflader kan være enten lokale eller offentlige – i Kitos kaldes det, at et system/snitflade har **lokal eller offentlig synlighed**. Lokale systemer er systemer som ikke har interesse for andre end netop jeres egen kommune. Det er typisk systemer der er udviklet lokalt eller specielt til jer. Tilsvarende kan snitflader være enten lokale eller offentlige. En lokal snitflade kan I selv oprette, men vil I have oprettet en offentlig snitflade, er det Kitos-Sekretariatet der opretter.
 
+<br>
 
 ## I. Oversigten "IT Systemer i "kommunenavn""
 
@@ -64,47 +65,54 @@ Når du åbner et objekt fra oversigten, vil du se oplysninger om systemet. Bem�
 
 <img width="1915" height="782" alt="Billede  Lokal data vs fælles" src="https://github.com/user-attachments/assets/c0efc452-68f1-4715-afe0-ccb01693a520" />
 
-
+<br>
 
 ## II. Oversigten "IT Systemkatalog"
 
 Dette er det fælleskommunale systemkatalog, dvs. et katalog over alle systemer som mindst én af Kitos medlemskommuner har eller har haft i anvendelse. Navngivning og et unikt ID-nummer sikrer at vi kan identificere systemer på tværs af kommuner, og være sikre på at vi taler om det samme system. 
 
 I venstre kolonne "**Anvendes**" kan du se, om det pågældende system er taget i anvendelse i jeres kommune.
-
-
+<br>
+<br>
 <img width="1913" height="723" alt="Billede  Systemkatalog" src="https://github.com/user-attachments/assets/e16bd6c5-f472-4d53-8cbe-b75b2a1c8621" />
-
+<br>
+<br>
 Åbner du et objekt fra oversigten, vil du få vist oplysninger vedrørende systemet. Dette er fælles data, som vedligeholdes af sekretariatet. 
 Hvis du opdager, at der er fejl i data i IT Systemkataloget, så meld det ind til Kitos-Sekretariatet på [info@kitos.dk](mailto:info@kitos.dk). Vi har alle et fælles ansvar for at data er opdateret.
+
+<br>
 
 Det er muligt at **tilpasse visningen** af systemkataloget, dvs. eks. fjerne kolonner. Tryk på "Tilpas kolonner" i højre hjørne. Data slettes ikke. Det er kun visningen der redigeres. 
 Det er altid muligt at vende tilbage til standardopsætningen, ved at trykke på **GENDAN** knappen.
 
-
+<br>
+<br>
 
 Hvis en bruger i systemkataloget rykker rundt på kolonnerne, så gemmer systemet automatisk den opsætning til brugeren. Trykker brugerne så på **GENDAN**, så gendannes standardopsætningen for brugeren.
+<br>
 
 Man kan ligeledes gemme et filter ved at trykke på **GEM**. Et gemt filter fremvises ved at trykke på **ANVEND** knappen og slettes på **SLET**.
 
 Lokaladministrator kan ikke forme en lokal kommune-standardopsætning for alle brugere i systemkataloget. Det kan man derimod i det lokale systemoverblik. Se punktet ** Lokale opsætninger**.
-
-
+<br>
+<br>
 <img width="1918" height="468" alt="Billede  Genddan opsætning i systemkataloget" src="https://github.com/user-attachments/assets/e8dc8117-5ea6-4ab0-8c30-5e78dc312bc2" />
 
-
-
+<br>
+<br>
 
 ## III. Oversigten "Anvendelseshistorik"
 Det er muligt at gemme et overblik over systemer der er taget ud af anvendelse. Hvis man vælger at gemme historikken, så vil den fremgå her. Dette kan fravælges.
 
 Se kategorien "Anvendelseshistorik".
 
+<br>
+<br>
 
 <img width="1570" height="505" alt="Billede  Anvendelseshistorik" src="https://github.com/user-attachments/assets/8423e379-af4b-4177-9f8f-cec74e087ed9" />
 
-
-
+<br>
+<br>
 
 
 ## IV. Oversigten "Snitfladekatalog"
@@ -114,5 +122,5 @@ Snitfladekataloget viser en oversigt over alle centralt registrerede snitflader,
 
 
 Af kolonnen **Udstillersystem** kan du sortere og filtrere efter det system, snitfladen vedrører, og på den måde er det let at finde den relevante snitflade.
-
+<br>
 Der er flere oplysninger om ibrugtagning af snitflader i vejledningen om relationer og snitflader.
