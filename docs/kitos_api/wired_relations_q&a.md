@@ -1,5 +1,5 @@
 ---
-title: Wired Relations Q&A
+title: Cerivo Q&A
 layout: default
 nav_order: 3
 parent: Kitos Api
