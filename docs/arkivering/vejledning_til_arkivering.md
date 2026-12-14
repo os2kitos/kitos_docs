@@ -7,4 +7,62 @@ parent: Arkivering
  
 Her kan du se en vejledning og information omkring fanen arkivering.
 
-### Denne vejledning er stadig under udarbejdelse - Find den gamle vejledning her: https://info.kitos.dk/s/4SWJnd5ygyAaawW
+# Uddybende info om arkivering – 14.07.23
+
+Dette er et dokument, der er udarbejdet i samarbejde med arkivarer fra Kitos kommuner i forbindelse med, at arkiveringsfanen blev udviklet. De enkelte felter bliver her gennemgået.
+
+## Arkiveringspligt:
+
+Her kan du angive, om systemet er arkiveringspligtigt eller ej. Skal systemet ifølge Bekendtgørelse om bevaring og kassation af arkivalier i kommunerne, nr. 995 af 3. august 2010 arkiveres og gemmes for altid, eller kan data i systemet slettes? Du angiver om systemet skal bevares (B) eller om systemet skal kasseres (K).
+
+Feltet arkiveringspligt kan med fordel anvendes af systemejeren af det enkelte system til at danne sig et overblik over, om systemet er arkiveringspligtigt. Såfremt systemet skal bevares, skal kommunen i dialog med leverandøren om at få lavet en kontrakt omkring fremstilling af en arkiveringsversion af systemet, så kommunen kan overholde arkivpligten.
+
+## Arkivtype:
+
+Her kan du angive, hvilken type arkivering der er tale om. Har I valgt, at der sker arkivering løbende, eller har I valgt at lave en journalperiode afslutning, hvor alle sager er blevet lukket ned før arkivering, eller har I valgt at lave et øjebliksbillede af alt data i jeres arkiveringsversion? Du skal være opmærksom på, at hvis I laver et øjebliksbillede af al data i systemet i en arkiveringsversion, så skal metadata fra den afsluttede arkivering også tages med i den næste arkivering.
+
+## Arkiveringssted:
+
+Her angiver du, hvilket arkiv arkiveringsversionen skal afleveres til. Nogle kommuner afleverer deres arkiveringsversion til Rigsarkivet, andre kommuner har selv oprettet § 7 arkiver, som selv modtager og opbevarer arkiveringsversioner.
+
+Hvis din kommune har § 7 arkiv, men dette ikke fremgår af listen, så kan du få tilføjet din kode hos Kitos Sekretariatet ved at skrive til [info@kitos.dk](mailto:info@kitos.dk).
+
+## Arkiveringsleverandør:
+
+Her kan du fra leverandørlisten angive, hvilken leverandør som varetager fremstillingen af arkiveringsversionen. Man skal være opmærksom på, at systemleverandøren ikke altid er den samme som arkiveringsleverandøren. En række it-leverandører har efterhånden gjort sig til eksperter i at fremstille arkiveringsversioner af systemer, hvor de ikke er systemleverandør. Det kan nogle gange være en økonomisk fordel at indhente tilbud fra flere leverandører inden man bestiller en arkiveringsversion.
+
+## Arkiveringsteststed:
+
+Her kan du angive, hvilket arkiv som tester arkiveringsversionen for din kommune. Teststed behøver ikke være det samme arkiv, som det modtagende arkiv.
+
+## Arkiveringsbemærkninger:
+
+Her kan du tilføje evt. bemærkninger i forbindelse med arkiveringen. F.eks. ”arkivering af dette systemet tog ekstra lang tid p.g.a. følgende udfordringer hos leverandøren”, eller ”systemet indeholder oplysninger fra følgende områder …”
+
+## Arkiveringsfrekvens:
+
+Her kan du angive med hvilken frekvens, man laver arkiveringsversioner af systemet. Det anbefales, at der laves arkiveringsversioner af f.eks. ESDH –systemer med en 5 årig frekvens. Du kan anvende feltet ”Arkiveringsfrekvens” til at få overblik over, hvornår der næste gang skal ske arkivering, hvornår der næste gang skal indgås kontrakt med leverandøren omkring arkiveringsversion, og hvornår der næste gang skal være afsat penge til arkiveringen.
+
+## Dokumentbærende:
+
+Her kan du angive om systemet indeholder dokumenter eller ej. Sæt en markering i boksen, hvis systemet er dokumentbærende.”
+
+## Er der arkiveret fra systemet:
+
+Her kan du angive, om der tidligere er foretaget en arkivering af systemet. Som udgangspunkt vil feltet være blank, som angiver, at der endnu ikke er taget stilling.
+
+Har du fået fremstillet og afleveret en arkiveringsversion af systemet til det modtagende arkiv, skal der stå ”Ja”.
+
+## Journalperiode:
+
+I journalperiode angiver du den tidsperiode, som arkiveringsversionen dækker. Du skal være opmærksom på, at der godt kan være flere journalperioder under det enkelte system.
+
+Journalperioden angives ved at skrive den startdato til slutdato, som perioden dækker samt navnet på det unikke arkiv-ID, som er det unikke ID for arkiveringsversionen, som bestilles på Rigsarkivet.
+
+F.eks.
+
+01.01.2000 – 31.12.2005, Arkiv-ID:GLXB.1008
+
+01.01.2006 – 31.12.2010, Arkiv-ID:GLXB.1009
+
+For hver række med journalperiode, er der mulighed for at sætte et flueben i boksen ”Godkendt”. Du sætter flueben i godkendt, når arkiveringsversionen er blevet godkendt af det modtagende arkiv.
