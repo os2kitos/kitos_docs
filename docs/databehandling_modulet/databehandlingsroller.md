@@ -14,7 +14,11 @@ Hermed kan en bruger med "læse-rettighed" til kommunenens Kitos, få granuleret
 
 Det er kommunens "Lokal admin" der styrer, hvilke roller der kan vælges her og hvilke roller der har skriv eller læs.
 
-<!-- INDSÆT BILLEDE: Tilknytning af databehandlingsroller -->
+
+<img width="2002" height="704" alt="image" src="https://github.com/user-attachments/assets/8869bf1d-5672-490c-a74b-360e875c4573" />
+
+<br>
+
 
 Der er p.t. oprettet en række roller, som kan anvendes.
 
