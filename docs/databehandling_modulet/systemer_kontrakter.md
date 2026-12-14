@@ -1,4 +1,3 @@
-
 ---
 title: Systemer og kontrakter
 layout: default
