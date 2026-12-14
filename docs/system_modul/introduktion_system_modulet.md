@@ -37,8 +37,9 @@ De to kataloger (IT systemkatalog og Snitfladekatalog) er fælles kataloger, som
 Kategorierne beskrives kort nedenfor. Mere info finder du i strukturen til venstre.
 
 
-Hvis du ønsker at få tilføjet et system eller en snitflade, skal du kontakte Kitos-Sekretariatet, men undersøg først om systemet eller snitfladen allerede er oprettet i et af katalogerne, evt. under en alternativ betegnelse. 
-Systemer og snitflader kan være enten lokale eller offentlige – i Kitos kaldes det, at et system/snitflade har lokal eller offentlig synlighed. Lokale systemer er systemer som ikke har interesse for andre end netop jeres egen kommune. Det er typisk systemer der er udviklet lokalt eller specielt til jer. Tilsvarende kan snitflader være enten lokale eller offentlige. En lokal snitflade kan I selv oprette, men vil I have oprettet en offentlig snitflade, er det Kitos-Sekretariatet der opretter.
+Hvis du ønsker at få **tilføjet et system eller en snitflade**, skal du kontakte Kitos-Sekretariatet, men undersøg først om systemet eller snitfladen allerede er oprettet i et af katalogerne, evt. under en alternativ betegnelse. 
+
+Systemer og snitflader kan være enten lokale eller offentlige – i Kitos kaldes det, at et system/snitflade har **lokal eller offentlig synlighed**. Lokale systemer er systemer som ikke har interesse for andre end netop jeres egen kommune. Det er typisk systemer der er udviklet lokalt eller specielt til jer. Tilsvarende kan snitflader være enten lokale eller offentlige. En lokal snitflade kan I selv oprette, men vil I have oprettet en offentlig snitflade, er det Kitos-Sekretariatet der opretter.
 
 
 ## Oversigten IT Systemer i "kommunenavn"
