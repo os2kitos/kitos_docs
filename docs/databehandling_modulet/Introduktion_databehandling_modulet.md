@@ -197,16 +197,4 @@ Så mangler du en rolle, der passer til din kommune, kan du skrive til [info@kit
 
 Du kan tilknytte en rolle og vælge den person i din organisation, der er ansvarlig - på samme måde, som du tilknytter roller i de øvrige moduler i Kitos.
 
-## Advis
-
-Advis oprettes som i de andre moduler.
-
-Se særskilt vejledning om oprettelse af adviser.
-
-## Referencer
-
-Referencer fungerer som i de andre moduler.
-
-Se særskilt vejledning om oprettelse af referencer.
-
 
