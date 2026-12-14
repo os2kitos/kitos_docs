@@ -7,6 +7,13 @@ parent: Databehandling modulet
 
 ## Databehandlingsroller
 
+
+Her tilknyttes personer (Kitos-brugere i din organisation) til forretningsrollen Databehandlingsroller på den pågældende kontrakt. Disse Databehandlingsroller kan give skriverettigheder til den pågældende kontrakt, hvis det er en rolle med "SKRIV" rettighed.
+
+Hermed kan en bruger med "læse-rettighed" til kommunenens Kitos, få granuleret adgang ned til kun at omfatte en/flere specifikke kontrakter.
+
+Det er kommunens "Lokal admin" der styrer, hvilke roller der kan vælges her og hvilke roller der har skriv eller læs.
+
 <!-- INDSÆT BILLEDE: Tilknytning af databehandlingsroller -->
 
 Der er p.t. oprettet en række roller, som kan anvendes.
