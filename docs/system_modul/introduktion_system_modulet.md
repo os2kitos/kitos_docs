@@ -15,17 +15,18 @@ IT-Systemmodulet er det centrale modul i Kitos.
 
 Modulet består af fire dele. Hold musen ind over teksten "IT systemer". Herfra kan du klikke på en af følgende:
 
-**I. Oversigten IT Systemer i "kommunenavn"**  
-  Oversigten over hvilke systemer der er taget i anvendelse i kommunen
+ 
+**[I. Oversigten IT Systemer i](#it-systemer)**  
+Oversigten over hvilke systemer der er taget i anvendelse i kommunen.
 
-**II. Anvendelseshistorik**  
-  Kommunens tidligere anvendte systemer
+**[II. Anvendelseshistorik](#anvendelseshistorik)**  
+Kommunens tidligere anvendte systemer.
 
-**III. Et IT Systemkatalog**  
-  Det samlede katalog med alle IT-Systemer
+**[III. Et IT Systemkatalog](#it-systemkatalog)**  
+Det samlede katalog med alle IT-Systemer.
 
-**IV. Et Snitfladekatalog**  
-  Det samlede katalog med alle snitflader
+**[IV. Et Snitfladekatalog](#snitfladekatalog)**  
+Det samlede katalog med alle snitflader.
 
 <br>
 
@@ -47,6 +48,8 @@ Systemer og snitflader kan være enten lokale eller offentlige – i Kitos kalde
 <br>
 
 ## I. Oversigten "IT Systemer i "kommunenavn""
+<h2 id="IT Systemer i "kommunenavn">I. Oversigten "IT Systemer i "kommunenavn""</h2>
+
 
 
 
@@ -69,6 +72,8 @@ Når du åbner et objekt fra oversigten, vil du se oplysninger om systemet. Bem�
 <br>
 
 ## II. Oversigten "IT Systemkatalog"
+<h2 id="IT Systemkatalog">II. Oversigten "IT Systemkatalog"</h2>
+
 
 Dette er det fælleskommunale systemkatalog, dvs. et katalog over alle systemer som mindst én af Kitos medlemskommuner har eller har haft i anvendelse. Navngivning og et unikt ID-nummer sikrer at vi kan identificere systemer på tværs af kommuner, og være sikre på at vi taler om det samme system. 
 
@@ -104,6 +109,7 @@ Se punktet **Lokale opsætninger**.
 <br>
 
 ## III. Oversigten "Anvendelseshistorik"
+<h2 id="Anvendelseshistorik">III. Oversigten "Anvendelseshistorik"</h2>
 Det er muligt at gemme et overblik over systemer der er taget ud af anvendelse. Hvis man vælger at gemme historikken, så vil den fremgå her. Dette kan fravælges.
 
 Se kategorien "Anvendelseshistorik".
@@ -118,6 +124,7 @@ Se kategorien "Anvendelseshistorik".
 
 
 ## IV. Oversigten "Snitfladekatalog"
+<h2 id="snitfladekatalog">IV. Oversigten "Snitfladekatalog"</h2>
 
 Snitfladekataloget viser en oversigt over alle centralt registrerede snitflader, samt de lokale snitflader, som er oprettet i jeres kommune.
 
