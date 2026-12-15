@@ -44,20 +44,3 @@ Billedet illustrerer hvordan fanerne vises i venstre side af skærmen. Bemærk h
 <img width="376" height="955" alt="image" src="https://github.com/user-attachments/assets/ca76d0f5-d0f8-4f39-ad79-006d23da2975" />
 
 
-
-
-### Visning i kolonneoverblik og udtræk
-
-Den første lokale reference vises automatisk i overblikket.
-
-Har du flere referencer, kan du vælge én af dem til visning ved at klikke på **"Vis i overblik"**, når du opretter eller redigerer en reference.
-
-> **Bemærk:**
->
-> Der kan kun vises én lokal reference ad gangen i overblikket.
-
-Sekretariatet kan også tilknytte referencer til et IT-system via det fælles IT-systemkatalog.
-
-Disse vises under **"Data fra IT-systemkataloget"** og kan ikke ændres lokalt.
-
-
