@@ -19,11 +19,12 @@ Modulet består af fire dele. Hold musen ind over teksten "IT systemer". Herfra 
 **[I. Oversigten IT Systemer i](#it-systemer)**  
 Oversigten over hvilke systemer der er taget i anvendelse i kommunen.
 
-**[II. Anvendelseshistorik](#anvendelseshistorik)**  
+**[II. Et IT Systemkatalog](#it-systemkatalog)**  
+Det samlede katalog med alle IT-Systemer.
+
+**[III. Anvendelseshistorik](#anvendelseshistorik)**  
 Kommunens tidligere anvendte systemer.
 
-**[III. Et IT Systemkatalog](#it-systemkatalog)**  
-Det samlede katalog med alle IT-Systemer.
 
 **[IV. Et Snitfladekatalog](#snitfladekatalog)**  
 Det samlede katalog med alle snitflader.
