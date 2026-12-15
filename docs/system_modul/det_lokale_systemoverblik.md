@@ -45,101 +45,6 @@ Billedet illustrerer hvordan fanerne vises i venstre side af skærmen. Bemærk h
 
 
 
-# Fanen Arkivering
-
-Her findes to faner - Den ene er lokal data og den anden fane er data fra det fælles systemkatalog.
-
-<img width="1485" height="585" alt="image" src="https://github.com/user-attachments/assets/f0ac9905-e6c4-4eb5-b633-e422eb2296c2" />
-
-## Lokal data fra kommunen
-
-## Arkivering
-
-Her kan du angive lokale oplysninger omkring arkivering.
-
-### Arkiveringspligt
-
-Her kan du angive, om der er arkiveringspligt på jeres lokale anvendelse af systemet.
-
-Det er først, når du har sat en værdi i feltet, at de øvrige felter på siden åbner sig op.
-
-Vi følger udfaldene fra Rigsarkivets D-guldliste.
-
-> **Bemærk!**
->
-> Blankt felt = der er ikke taget stilling.
-
-### Arkivtype
-
-Her kan du angive, hvilken arkivtype der er tale om, f.eks.:
-
-- Løbende
-- Periode
-- Øjebliksbillede
-
-### Arkiveringssted
-
-Her kan du tilføje arkiveringsstedet.
-
-Hvis det ønskede arkiveringssted ikke findes på listen, kan KITOS-sekretariatet oprette nye arkiveringssteder efter henvendelse.
-
-### Arkiveringsleverandør
-
-Her kan du angive, hvilken leverandør der udfører arkiveringen.
-
-### Arkiveringsteststed
-
-Her kan du angive, hvor du får arkiveringen testet.
-
-Hvis det ønskede arkiveringsteststed ikke findes på listen, kan KITOS-sekretariatet oprette nye arkiveringssteder efter henvendelse.
-
-### Arkiveringsbemærkninger
-
-Her kan du tilføje eventuelle bemærkninger i forbindelse med arkiveringen.
-
-### Arkiveringsfrekvens
-
-Her kan du angive arkiveringsfrekvens i antal år.
-
-### Dokumentbærende
-
-Her kan du markere, om systemet er dokumentbærende.
-
-### Er der arkiveret fra systemet
-
-Her kan du angive, om der er foretaget en arkivering.
-
-
-## Tilføj journalperiode
-
-Her kan du angive:
-
-- Startdato
-- Slutdato
-- Arkiv-id
-- Du kan angive, om der er sket godkendelse
-
-Du kan indtaste flere rækker.
-
-## Data fra IT systemkataloget
-
-### Information om Rigsarkivets vejledning til arkivering
-
-Her vises Rigsarkivets vejledning til arkivering fra det fælles systemkatalog.
-
-Naviger direkte til systemets stamdata via linket øverst i højre side.
-
-### Information om Rigsarkivets vejledning i systemkataloget
-
-<img width="1524" height="386" alt="image" src="https://github.com/user-attachments/assets/d8e77618-db35-4f3f-94dd-63e683c26a91" />
-
-
-Navigerer du til systemkataloget, kan du under **Rigsarkivets vejledning til arkivering** på systemet se den værdi, der måtte være indtastet i IT-systemkataloget på baggrund af Rigsarkivets D-Guldliste.
-
-Det er også denne værdi, der vises her.
-
-I systemkataloget er der yderligere et link til Rigsarkivet, hvis du har brug for yderligere information.
-
 # Fanen Hierarki
 
 
@@ -165,35 +70,9 @@ Ved markering af denne, vises de systemer i hierarkiet, som er tilgængelige via
 
 Ved markering af denne, vises de systemer i hierarkiet, som organisationen aktuelt har taget i anvendelse.
 
-# Lokale KLE
 
-## Nedarvede opgaver (Data fra IT Systemkataloget)
 
-Her vises de KLE-opgaver, som er tilknyttet systemet via det fælles IT-systemkatalog og automatisk nedarvet til systemanvendelsen.
 
-Hvis en KLE-opgave ikke er relevant for organisationens anvendelse af systemet, kan den fjernes ved at klikke på skraldespandsikonet ud for KLE-opgaven.
-
-Den fjernede KLE-opgave vil fortsat være synlig i oversigten, men vises med gennemstregning og indgår ikke i kolonneoverblikket.
-
-Ønsker du senere at gendanne KLE-opgaven, kan dette gøres via **"+"-ikonet**, som vises ud for den gennemstregede KLE-opgave.
-
-## Lokale KLE-opgaver
-
-Her kan du tilknytte lokale KLE-opgaver, som afviger fra eller supplerer de KLE-opgaver, der er tilknyttet systemet via det fælles systemkatalog.
-
-Funktionen gør det muligt at registrere lokale variationer i systemets anvendelse, så systemregistreringen afspejler den faktiske brug i organisationen.
-
-Du tilføjer lokale KLE-opgaver til kommunens IT-system ved at klikke på **"Tilknyt opgave"** og herefter:
-
-1. Vælge den relevante hovedgruppe.
-2. Vælge den relevante undergruppe.
-3. Fremsøge og tilknytte opgaven.
-
-> **Bemærk:**
->
-> Du kan gentage processen lige så mange gange, som der er behov for.
-
-<img width="1491" height="619" alt="image" src="https://github.com/user-attachments/assets/ff0c05be-81aa-4c08-81da-00e735783f53" />
 
 # Fanen Advis
 
