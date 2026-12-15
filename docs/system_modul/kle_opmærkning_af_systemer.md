@@ -46,13 +46,46 @@ Er I ikke enige i den konkrete KLE-opmærkning, er I meget velkomne til at henve
 
 <img width="1736" height="1004" alt="image" src="https://github.com/user-attachments/assets/e2b6ca5a-0d48-4542-8b8b-f634df6f3c11" />
 
-### Fanen lokale KLE
 
-Her vises KLE øverst i rubrikken "Nedarvede data fra systemkataloget". I denne rubrik kan du LOKALT redigere i de KLE numre der er sat fra det offentlige systemkatalog.
-I rubrikken "Lokalt tilknyttet opgaver" kan du tilføje LOKALE KLE til dit system - Overvej nøje om det er indsatsen værd, før I begynder at anvende lokal KLE-opmærkning.
+## Fanen lokale KLE
+
+
+### Nedarvede opgaver (Data fra IT Systemkataloget)
+
+Her vises de KLE-opgaver, som er tilknyttet systemet via det fælles IT-systemkatalog og automatisk nedarvet til systemanvendelsen.
+
+Hvis en KLE-opgave ikke er relevant for organisationens anvendelse af systemet, kan den fjernes LOKALT ved at klikke på skraldespandsikonet ud for KLE-opgaven.
+
+Den fjernede KLE-opgave vil fortsat være synlig i oversigten, men vises med gennemstregning og indgår ikke i kolonneoverblikket.
+
+Ønsker du senere at gendanne KLE-opgaven, kan dette gøres via **"+"-ikonet**, som vises ud for den gennemstregede KLE-opgave.
 
 
 <img width="1725" height="849" alt="image" src="https://github.com/user-attachments/assets/fbab221c-610b-4735-a96b-bf04700da087" />
+
+
+
+### Lokalt tilknyttet KLE-opgaver
+
+I rubrikken "Lokalt tilknyttet opgaver" kan du tilføje LOKALE KLE til dit system - Overvej nøje om det er indsatsen værd, før I begynder at anvende lokal KLE-opmærkning.
+
+
+
+Her kan du tilknytte lokale KLE-opgaver, som afviger fra eller supplerer de KLE-opgaver, der er tilknyttet systemet via det fælles systemkatalog.
+
+Funktionen gør det muligt at registrere lokale variationer i systemets anvendelse, så systemregistreringen afspejler den faktiske brug i organisationen.
+
+Du tilføjer lokale KLE-opgaver til kommunens IT-system ved at klikke på **"Tilknyt opgave"** og herefter:
+
+1. Vælge den relevante hovedgruppe.
+2. Vælge den relevante undergruppe.
+3. Fremsøge og tilknytte opgaven.
+
+> **Bemærk:**
+>
+> Du kan gentage processen lige så mange gange, som der er behov for.
+
+<img width="1491" height="619" alt="image" src="https://github.com/user-attachments/assets/ff0c05be-81aa-4c08-81da-00e735783f53" />
 
 
 
@@ -79,5 +112,10 @@ Der hvor et system er opmærket med et KLE-nummer, der ændres, vil ændringen s
 Angående KLE-numre der udgår, så slettes de fra Kitos (det er ikke længere muligt at vælge dem, hverken i IT-systemkataloget eller som lokal KLE), inklusiv at opmærkninger med udgåede KLE-numre fjernes fra systemerne.
 
 Så derfor er det en god idé at tjekke KLE-opmærkningen, når I alligevel er inde og kigge på et system, og så melde ind til os, hvis der skal påføres et nyt KLE-nummer.
+
+
+
+
+
 
 
