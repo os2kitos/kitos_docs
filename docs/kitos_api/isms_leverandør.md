@@ -36,7 +36,7 @@ Man kan **ikke** udvælge specifikke felter – det er en pakkeløsning med alle
 **Felter det omhandler:**
 - **Databehandlermodul – Tilsynsfanen**
     - Gennemført tilsyn: ja/nej
-   ilsyn: dato (dd.mm.åååå)
+   Tilsyn: dato (dd.mm.åååå)
     - Bemærkninger til tilsyn
     - Link til tilsynsrapport *(nyt felt i Kitos)*
 - **GDPR-fanen**
