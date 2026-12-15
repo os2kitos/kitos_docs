@@ -16,17 +16,16 @@ IT-Systemmodulet er det centrale modul i Kitos.
 Modulet består af fire dele. Hold musen ind over teksten "IT systemer". Herfra kan du klikke på en af følgende:
 
  
-**[I. Oversigten IT Systemer i](#it-systemer)**  
-Oversigten over hvilke systemer der er taget i anvendelse i kommunen.
+**[I. Oversigten IT Systemer](#it-systemer)**  
+Oversigten over hvilke systemer der er taget i anvendelse lokalt i kommunen.
 
-**[II. Et IT Systemkatalog](#it-systemkatalog)**  
-Det samlede katalog med alle IT-Systemer.
+**[II. IT Systemkatalog](#it-systemkatalog)**  
+Det samlede fællesoffentlig systemkatalog med alle IT-Systemer.
 
 **[III. Anvendelseshistorik](#anvendelseshistorik)**  
 Kommunens tidligere anvendte systemer.
 
-
-**[IV. Et Snitfladekatalog](#snitfladekatalog)**  
+**[IV. Snitfladekatalog](#snitfladekatalog)**  
 Det samlede katalog med alle snitflader.
 
 <br>
