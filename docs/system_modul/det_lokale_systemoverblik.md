@@ -63,7 +63,8 @@ Læs mere under [Lokale opsætninger](https://os2kitos.github.io/kitos_docs/docs
 
 ### Eksport af kolonneoverblik til Excel
 
-Læs mere under [Excel udtræk]([https://os2kitos.github.io/kitos_docs/docs/lokale_ops%C3%A6tninger_lokal_admin_settings](https://os2kitos.github.io/kitos_docs/docs/excel_udtr%C3%A6k/)/)
+Læs mere under [Excel udtræk](https://os2kitos.github.io/kitos_docs/docs/excel_udtr%C3%A6k/)
+
 
 
 
