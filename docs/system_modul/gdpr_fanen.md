@@ -1,5 +1,5 @@
 ---
-title: Fanen GDRP
+title: GDRP fanen
 layout: default
 nav_order: 5
 parent: System modulet
