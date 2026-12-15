@@ -2,7 +2,7 @@
 title: Systemroller
 layout: default
 nav_order: 7
-parent: system modulet
+parent: System modulet
 ---
 
 ## Fanen Systemroller
