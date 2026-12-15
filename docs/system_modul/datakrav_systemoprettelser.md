@@ -1,7 +1,7 @@
 ---
 title: Datakrav til oprettelse af systemer i IT-systemkataloget
 layout: default
-nav_order: 9
+nav_order: 13
 parent: System modulet
 ---
 
