@@ -10,7 +10,7 @@ parent: FK Organisation
 <br>
 
 Hvis kommunen tilslutter Kitos til FK Organisation ændres arbejdsgangen for
-organisationshierarkiet
+organisationshierarkiet.
 
 - Vedligehold af organisationshierarkiet foretages i FK Organisation (eller det
 system der føder data hertil)
