@@ -47,7 +47,7 @@ Systemer og snitflader kan være enten lokale eller offentlige – i Kitos kalde
 
 <br>
 
-## I. Oversigten "IT Systemer i "kommunenavn""
+
 <h2 id="IT Systemer i "kommunenavn">I. Oversigten "IT Systemer i "kommunenavn""</h2>
 
 
@@ -71,7 +71,6 @@ Når du åbner et objekt fra oversigten, vil du se oplysninger om systemet. Bem�
 <br>
 <br>
 
-## II. Oversigten "IT Systemkatalog"
 <h2 id="IT Systemkatalog">II. Oversigten "IT Systemkatalog"</h2>
 
 
@@ -108,7 +107,6 @@ Se punktet **Lokale opsætninger**.
 <br>
 <br>
 
-## III. Oversigten "Anvendelseshistorik"
 <h2 id="Anvendelseshistorik">III. Oversigten "Anvendelseshistorik"</h2>
 Det er muligt at gemme et overblik over systemer der er taget ud af anvendelse. Hvis man vælger at gemme historikken, så vil den fremgå her. Dette kan fravælges.
 
@@ -123,7 +121,6 @@ Se kategorien "Anvendelseshistorik".
 <br>
 
 
-## IV. Oversigten "Snitfladekatalog"
 <h2 id="snitfladekatalog">IV. Oversigten "Snitfladekatalog"</h2>
 
 Snitfladekataloget viser en oversigt over alle centralt registrerede snitflader, samt de lokale snitflader, som er oprettet i jeres kommune.
