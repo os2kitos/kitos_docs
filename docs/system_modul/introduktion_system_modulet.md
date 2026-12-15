@@ -132,6 +132,7 @@ Snitfladekataloget viser en oversigt over alle centralt registrerede snitflader,
 
 
 
+
 Af kolonnen **Udstillersystem** kan du sortere og filtrere efter det system, snitfladen vedrører, og på den måde er det let at finde den relevante snitflade.
 <br>
 Der er flere oplysninger om ibrugtagning af snitflader i vejledningen om relationer og snitflader.
