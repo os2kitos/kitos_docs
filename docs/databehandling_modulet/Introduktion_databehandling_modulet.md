@@ -8,193 +8,137 @@ parent: Databehandling modulet
 
 # Databehandlingsmodulet
 
-*Opdateret: 10.07.2023*
+*Opdateret: 15.12.2026 af ANH1*
 
 ## Baggrund
-
 Alle data vedrørende databehandling og databehandleraftaler er samlet i et selvstændigt modul.
-
-Oplysninger om databehandling eller databehandleraftaler skal lige som resten af informationerne i Kitos, styrke overblikket over kommunernes IT-system portefølje og kontrakter samt relevante og relaterede GDPR informationer.
-
-Databehandlingsmodulet løser ikke GDPR compliance-rollen, men komplimenterer den forretningsmæssige værdi, kommunen har med overblik over jeres IT portefølje.
-
-Andre GDPR-mæssige informationer ligger stadig under IT systemers GDPR fane, da de knytter sig direkte til de personoplysninger, der behandles i IT systemet.
-
-Udgangspunktet er, at det bliver muligt at knytte en databehandleraftale til en kontrakt og til et, flere eller ingen IT-systemer.
-
-Det nye modul giver mulighed for at opbevare oplysninger om det databehandler-forhold, der knytter sig til en kontrakt / IT system(er) - hvorvidt der skal indgås en databehandleraftale, er den indgået, hvem er leverandøren, benyttes underdatabehandlere, hvor hostes data, overføres data til 3. lande samt felter vedrørende tilsyn med databehandlere.
-
+I dette modul kan man knytte en databehandleraftale til en kontrakt og til et, flere eller ingen IT-systemer.
+Modulet supplerer GDPR fanen under den lokale systemportefølje.
+Oplysninger om databehandling eller databehandleraftaler skal lige som resten af informationerne i Kitos, styrke overblikket over kommunernes IT-systemportefølje og kontrakter samt relevante og informationer relateret til GDPR.
+<br>
+Databehandlingsmodulet kan ikke erstatte et ISMS-system (Information Security Management System). For integration mellem Kitos og jeres ISMS-system se vejledningen ”ISMS-leverandører i Kitos”.
 For at kunne oprette eller redigere registreringer i Databehandlingsmodulet skal man have rollen Kitos Lokaladmin, Kontraktadmin eller Systemadmin.
+<br>
 
-## Databehandling
+## Ny registrering i modulet Databehandling
+Der oprettes en registrering om databehandling ved at klikke på Opret registrering.
+Navngiv din registrering/databehandleraftale.
+<br>
+> **[Billede indsættes her]**
 
-1. Der oprettes en registrering om databehandling ved at klikke på **Opret registrering**.
+<br>
+Klik Gem eller Gem og gå til registrering for at komme til forsiden af databehandlingen.
+## Databehandling – fanen ”Forside”
+Gennemgang af felter på forsiden:
+<br>
+### Feltet ”Navn”
 
-<!-- INDSÆT BILLEDE: Oversigt over databehandlingsmodulet og knappen Opret registrering -->
-
-2. Navngiv din registrering/databehandleraftale.
-
-<!-- INDSÆT BILLEDE: Oprettelse og navngivning af databehandlingsregistrering -->
-
-Klik **Gem** eller **Gem og gå til registrering** for at komme til forsiden af databehandlingen.
-
-## Databehandling - forsiden
-
-Menuen på forsiden:
-
-<!-- INDSÆT BILLEDE: Menuen i databehandlingsmodulet -->
-
-### Navn
-
-Er fuldt med fra oprettelsen af denne registrering.
-
-### Sidst redigeret: Bruger og Sidst redigeret: Dato
-
-Disse felter er visningsfelter, der angiver hvem der sidst har redigeret i registreringen og hvornår.
-
-### Status
-
+Er fulgt med fra oprettelsen af denne registrering.
+<br>
+### Feltet ”Dataansvarlig”
+Hvem er den dataansvarlige? – regulerer om der skal indgås en databehandleraftale. Det er eks. muligt at vælge ”Kommune er selv dataansvarlig”.
+### Feltet ”Dataansvarlig bemærkning”
+Bemærkninger vedrørende databehandler-konstruktionen.
+### Feltet ”Status”
 Dette felt er et visningsfelt, der viser om databehandlingen har status aktiv eller ikke aktiv.
-
 En databehandlerregistrering har status aktiv, såfremt der ikke er registreret en kontrakt under Kontraktfanen. Eller at der er registreret en kontrakt under Kontrakt-fanen og denne har status Gyldig.
-
 En databehandlerregistrering har status ikke-aktiv, såfremt der er registreret en kontrakt under Kontrakt-fanen, som har status ikke-gyldig.
-
 Hvis databehandlerregistreringen har status ikke-aktiv, kan man ved at trykke på den lille firkant til højre i status-feltet se en forklaring på, hvorfor databehandlerregistreringen har status ikke-aktiv.
-
-### Dataansvarlig
-
-Hvem er den dataansvarlige? – regulerer om der skal indgås en databehandleraftale.
-
-### Databehandleraftale indgået
-
-- **Ja:** DBA er indgået.
-- **Nej:** DBA er ikke indgået – endnu.
-- **Ikke relevant:** Der skal ikke indgås en DBA, og der behøves herefter ikke udfyldt flere felter i modulet.
-
-### Bemærkning
-
-Vedrørende databehandler-konstruktionen.
-
-### Overførsel til usikre 3. lande
-
-- **Ja:** Der overføres persondata til usikre 3. lande.
-- **Nej:** Der overføres ikke persondata til usikre 3. lande.
-
-### Overførselsgrundlag
-
-Hvad er overførselsgrundlaget for aftalen.
-
-### Databehandler
-
+### Felterne ”Sidst redigeret: Bruger” og ”Sidst redigeret: Dato”
+Disse felter er visningsfelter, der angiver hvem der sidst har redigeret i registreringen og hvornår. De udfyldes automatisk når der foretages ændringer.
+### Afkrydsningsboks ”Gennemtving deaktivering”
+Anvendes til at sikre deaktivering.
+### Feltet ”Ansvarlig organisationsenhed”
+Vælg ansvarlig enhed. Tilgængelige enheder hentes fra organisationsmodulet.
+### Feltet ”Databehandleraftale indgået”
+- Ja: DBA er indgået.
+- Nej: DBA er ikke indgået – endnu.
+- Ikke relevant: Der skal ikke indgås en DBA, og der behøves herefter ikke udfyldt flere felter i modulet.
+### Feltet "Dato for indgåelse af databehandleraftale"
+Her skrives dato.
+### Feltet "Databehandleraftale bemærkning"
+Dette er et felt med plads til korte interne noter som kan være relevante i det fremtidige arbejde.
+### Rubrikken overførselsgrundlag
+Her anføres overførselsgrundlaget for aftalen. Der kan vælges imellem:
+- Ikke relevant
+- EU-US Data Privacy Framework
+- EU's standard kontrakt/standard
+- Contract clauses 2022
+- Privacy Shield
+- Andet
+- Intet
+- Binding coporate rules/BCR
+- EU og EØS
+### Rubrikken "Databehandler"
 Hvem er databehandleraftalen indgået med?
-
-Vælg fra listen over leverandører. Du kan søge på navn og på CVR-nr.
-
-### Underdatabehandlere
-
-Her kan du angive, om der er underdatabehandlere koblet til denne databehandlerregistrering – angivet med værdierne ja/nej/blank.
-
-Hvis du har valgt **Ja**, åbner der i en pop-up mulighed for at registrere:
-
+Vælg fra listen over leverandører i Kitos. Du kan søge på navn og på CVR-nr.
+Hvis leverandøren skal tilføjes skal du oprette den via sekretariatet.
+### Rubrikken "Underdatabehandlere"
+Her kan underdatabehandlere tilføjes.
+Tryk på "Tilføj underdatabehandler".
+Der åbnes herefter en pop-up med mulighed for at registrere:
 - Underdatabehandler (her kan du søge på navn eller CVR-nr.)
 - Overførselsgrundlag
-- Om der sker overførsel til usikkert 3. land
+- Om der sker overførsel til usikkert 3. land (Ja eller nej)
 - Hvilket land der i givet fald er tale om
-
+> **[Billede indsættes her]**
 ## Fanen IT-systemer
-
 Her tilknyttes det eller de IT-systemer, som databehandleraftalen vedrører.
-
 Det er muligt efterfølgende at klikke på det valgte IT-system og komme direkte frem til IT-systemets forside.
-
 Ved klik på tilbageknappen i browseren kommer man retur til databehandleregistreringen.
-
+> **[Billede indsættes her]**
 ## Fanen IT-kontrakter
-
 Her kan man se om der er en kontrakt tilknyttet til databehandlingsregistreringen.
-
 Det er muligt at klikke og komme direkte over på kontraktens forside.
-
 Ved klik på tilbageknappen i browseren kommer man retur til databehandleregistreringen.
-
-Selve tilknytningen mellem en kontrakt og en registrering i Databehandlingsmodulet sker under kontrakten i Kontraktmodulet.
-
+Bemærk at selve tilknytningen mellem en kontrakt og en databehandlingsregistrering skal udføres under kontrakten i Kontraktmodulet. Derefter vil den blive vist her i Databehandlermodulet.
 Man kan vælge, om man vil markere om en kontrakt skal være afgørende for, om en databehandlerregistrering skal have status aktiv/ikke-aktiv.
-
-<!-- INDSÆT BILLEDE: Valg af kontrakt som afgørende for databehandlingens status -->
-
 Hvis man her vælger, at en kontrakt skal afgøre om databehandlerregistreringen skal have status aktiv/ikke-aktiv, så vil databehandlerregistreringen få status aktiv, såfremt den markerede kontrakt er gyldig.
-
 Hvis den markerede kontrakt ikke er gyldig, vil databehandlerregistreringen få status ikke-aktiv.
-
-**Bemærk:** Hvis man **ikke** vælger, at en kontrakt skal afgøre om databehandlingen er aktiv, vil databehandlerregistreringens status være aktiv.
-
-Databehandlingens status kan ses i feltet **Status** på fanen Forsiden samt i kolonnen **Status (Markeret kontrakt)** på overblikssiden.
-
+Bemærk: Hvis man ikke vælger, at en kontrakt skal afgøre om databehandlingen er aktiv, vil databehandlerregistreringens status være aktiv.
+Databehandlingens status kan ses i feltet Status på fanen Forsiden samt i kolonnen Status (Markeret kontrakt) på overblikssiden.
 ## Fanen Tilsyn
-
-### Tilsynsmulighed
-
-Hvilken type revisionsrapport modtager kommunen fra databehandleren kombineret med hvilke yderligere tilsyn kommunen kan gøre sig.
-
-### Bemærkning
-
-Til tilsyn generelt.
-
-### Tilsynsinterval
-
+### Feltet "Tilsynsinterval"
 Hvor ofte skal tilsyn med databehandleren gennemføres?
-
 Eksempelvis:
-
 - Halvårligt
 - Årligt
 - Hvert andet år
-
-### Bemærkning
-
+### Feltet " Bemærkninger til interval"
 Bemærkning til tilsynsintervallet.
-
-### Planlagt tilsyn
-
+### Feltet " Planlagt tilsyn"
 Her kan du indsætte dato for et kommende planlagt tilsyn.
-
-### Gennemført tilsyn
-
-Ja eller Nej.
-
-### Bemærkning
-
-Bemærkning til om der er gennemført tilsyn.
-
-### Registrering af gennemførte tilsyn
-
-Vælger du **Ja** i Gennemført tilsyn, kan du oprette data vedrørende tilsyn:
-
-- Dato for seneste tilsyn
-- Eventuelle bemærkninger til tilsynet
-
-Du kan oprette flere tilsyn med tilhørende dato og bemærkning.
-
-**Bemærk:** Hvis du har valgt Ja i Gennemført tilsyn og oprettet tilsyn, og du så ændrer Ja til Nej eller blank, så slettes de tilsyn, du måtte have oprettet.
-
-### Referencer til tilsynsrapporter
-
-Under Referencer er det muligt at linke til selve revisionsrapporten og til den tilsynsrapport kommunen har gennemgået for databehandleren.
-
+### Feltet " Bemærkning"
+Til tilsyn generelt.
+### Rubrikken " Tilsynsmulighed"
+Hvilken type revisionsrapport modtager kommunen fra databehandleren.
+Bemærk at hvis kommunen er medlem af Det fælleskommunale Databehandlersekretariat, DBS, så bør I sætte jer særskilt ind den tekniske understøttelse af samspillet mellem OS2 Kitos og DBS.
+### Rubrikken "Gennemførte og kommende tilsyn"
+Gennemførte og kommende tilsyn
+Her kan du oprette data vedrørende tilsyn. Bemærk at der kan tilføjes flere tilsyn.
+Klik "Opret tilsyn".
+Herefter åbnes en pop up med følgende felter:
+> **[Billede indsættes her]**
+### Feltet "Link til tilsynsrapport"
+Her er det muligt at linke til selve revisionsrapporten og til den tilsynsrapport kommunen har gennemgået for databehandleren.
 Det er muligt at oprette lige så mange links eller referencer man ønsker, hvilket giver mulighed for at vise tidligere års tilsynsrapporter og dermed vise historikken omkring tilsyn af DBA.
-
-## Databehandlingsroller
-
-<!-- INDSÆT BILLEDE: Tilknytning af databehandlingsroller -->
-
-Der er p.t. oprettet en række roller, som kan anvendes.
-
-Sekretariatet kan oprette flere roller hvis nødvendigt.
-
-Så mangler du en rolle, der passer til din kommune, kan du skrive til [info@kitos.dk](mailto:info@kitos.dk) – så får vi den oprettet asap.
-
+### Feltet " Dato"
+Angiver dato bagud eller frem i tid.
+Bemærk at feltet slår igennem i kolonneoverblikket og udtræk på feltet "Gennemført tilsyn Ja/Nej".
+### Feltet "Tilsynsmulighed"
+Her kan tilføjes én eller flere. Bemærk at hvis i er med af Det fælleskommunale Databehandlersekretariat, DBS, så bør I sætte jer særskilt ind den tekniske understøttelse af samspillet mellem OS2 Kitos og DBS.
+### Feltet "Bemærkning"
+Her er plads til korte interne noter.
+## Fanen "Databehandlingsroller"
+Her er der mulighed for at notere roller, f.eks. kan man angive hvem der er Informationssikkerhedsansvarlig.
 Du kan tilknytte en rolle og vælge den person i din organisation, der er ansvarlig - på samme måde, som du tilknytter roller i de øvrige moduler i Kitos.
+Der er p.t. oprettet en række roller, som kan anvendes. Men kommunerne anvender her en række forskellige betegnelser. Sekretariatet kan derfor oprette flere roller hvis nødvendigt.
+Mangler du en rolle, der passer til din kommune, kan du skrive til info@kitos.dk – så får vi den oprettet asap.
+## Fanen "Advis"
+Her er det muligt at oprette advis. Se separat vejledning om Advis.
+## Fanen "Referencer"
+Her kan anføres et sagsnummer eller der kan anføres et link.
+Klik på "Opret reference"
+> **[Billede indsættes her]**
 
 
