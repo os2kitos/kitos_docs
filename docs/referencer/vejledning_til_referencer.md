@@ -132,3 +132,5 @@ I IT-systemkataloget kan Sekretariatet tilknytte referencer til et IT-system.
 Denne reference vises på systemforsiden under fanen "Data fra systemkataloget" og kan ikke ændres.
 
 <img width="1988" height="618" alt="image" src="https://github.com/user-attachments/assets/072aac02-e0af-4b5a-a79e-096d6af57016" />
+
+
