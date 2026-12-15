@@ -45,22 +45,6 @@ Billedet illustrerer hvordan fanerne vises i venstre side af skærmen. Bemærk h
 
 
 
-# Fanen relationer
-
-Der henvises til vejledningen i menuen om [snitflader og relationer](https://os2kitos.github.io/kitos_docs/docs/snitflader_og_relationer/)
-
-#Fanen udstillet snitflader
-
-## Udstillede snitflader
-
-På denne side kan du se en oversigt over de snitflader, IT-systemet udstiller.
-
-Hvis der ikke er knyttet nogen snitflade til systemet, vil der blot stå:
-
-**Systemet udstiller ingen snitflader.**
-
-Udstillersystemet til en snitflade registreres i snitfladekataloget - Læs evt. mere i menupunktet [snitflader og relationer](https://os2kitos.github.io/kitos_docs/docs/snitflader_og_relationer/)
-
 # Fanen Arkivering
 
 Her findes to faner - Den ene er lokal data og den anden fane er data fra det fælles systemkatalog.
