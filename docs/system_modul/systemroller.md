@@ -23,10 +23,13 @@ Det er kommunens "Lokal admin" der styrer, hvilke roller der kan vælges her og 
 
 ### Bruges eksternt
 
-Hvis denne er markeret betyder det, at der i Lokal Admin-menuen er givet en markering på denne rolle, som betyder at rollen sendes/brugs af et eksternt system, f.eks. et ISMS-system.
+Hvis denne er markeret betyder det, at der i Lokal Admin-menuen er givet en markering på denne rolle, som betyder at rollen sendes/bruges af et eksternt system, f.eks. et ISMS-system. Dette er tilfældet hvis man via en systemintegration, deler denne rolle.
 
-<img width="1592" height="483" alt="image" src="https://github.com/user-attachments/assets/a5bb92bc-9a85-4201-b7e1-7f664adfc494" />
 
+<img width="2240" height="466" alt="image" src="https://github.com/user-attachments/assets/640bf314-d388-4a2b-ab4d-190c58a8a6a5" />
+
+
+<br>
 <br>
 
 
