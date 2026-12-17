@@ -39,7 +39,7 @@ Pr. 30.10.2026 omfatter integrationen følgende felter:
 
 ## Opsætning i KITOS
 
-### 1. Åbn ISMS-leverandør
+### 1. Gå til menuen ISMS-ansvarlig
 
 Som **Lokal Admin** skal du:
 
@@ -48,10 +48,6 @@ Som **Lokal Admin** skal du:
 3. Vælge **ISMS-leverandør**.
 
 
-<img width="1911" height="614" alt="image" src="https://github.com/user-attachments/assets/6a5d33ca-cb66-4a6d-80ea-c899b386ef23" />
-
-<br>
-
 ### 2. Tilføj OS2Compliance som leverandør
 
 1. Klik på den blå **+ TILFØJ**-knap.
@@ -59,17 +55,21 @@ Som **Lokal Admin** skal du:
 3. Bekræft tilføjelsen.
 
 
-<img width="1882" height="688" alt="image" src="https://github.com/user-attachments/assets/cb169cfb-257a-427d-9331-72aca977c388" />
+<img width="1898" height="643" alt="image" src="https://github.com/user-attachments/assets/b8d7cb96-06c0-4ea8-a7bf-1fa5f6bd7833" />
+
+
 <br>
 
 Når OS2Compliance er valgt, kan kommunen konfigurere, hvilke felter der skal udveksles data på.
+
 
 ### 3. Indstil felter
 
 Klik på **Indstil felter**.
 
 
-<img width="1886" height="813" alt="image" src="https://github.com/user-attachments/assets/1b4942eb-40cd-407a-9308-16ee98d8e662" />
+<img width="1895" height="889" alt="image" src="https://github.com/user-attachments/assets/0603dcfc-6d20-46e1-a596-fa85e866e62b" />
+
 
 <br>
 
