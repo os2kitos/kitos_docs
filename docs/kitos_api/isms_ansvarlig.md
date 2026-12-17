@@ -10,26 +10,25 @@ Vejledning til funktionen *ISMS Ansvarlig* i Lokal Admin menuen.
 ISMS-ansvarlig er en integrationsrolle en leverandør kan få tilknyttet, så leverandøren kan PUSHE data ind til Kitos. Der er altså tale om en integration som sender data et eksternt system til KITOS.
 
 
-## Indhold
-1. ISMS-Ansvarlig i Kitos
-    - Supplier begrebet
-    - Udvalgte felter der kan modtages data på
-2. Vejledning
-    - Hvad skal jeres ISMS-Leverandør gøre?
-
+## ISMS-Ansvarlig i Kitos
+1. ISMS-Supplier rettigheden
+2. Udvalgte felter der kan modtages data på
+3. Vejledning
+4. Hvad skal jeres ISMS-Leverandør gøre?
+ 
 ---
 
-## 1. ISMS-Leverandører i Kitos
+## ISMS-Leverandører i Kitos
 
-### 1.1 Supplier begrebet
-Der er i Kitos indført en ny **”Supplier”** rettighed, som via feltbaseret autorisation, kan give rettigheder til en udvalgt ISMS-leverandør til at være *master* på udvalgte felter i Kitos.  
+### 1 ISMS Supplier rettigheden
+Der er i Kitos indført en ny **”Supplier”** rettighed, som via feltbaseret autorisation, kan give rettigheder til en udvalgt ISMS-leverandør kan være *master* på udvalgte felter i Kitos.  
 Dette betyder, at en Kitos-kommune kan vælge at modtage data fra sin ISMS-leverandør på udvalgte felter, som dermed bliver låst for redigering i Kitos.  
 
 Denne funktionalitet kan bruges af alle kommuner sammen med alle leverandører, som er oprettet som organisation i Kitos.  
 
 ---
 
-### 1.2 Udvalgte felter der kan modtages data på pr. 03.11.25
+### 2 Udvalgte felter der kan modtages data på pr. 03.11.25
 Kommunerne har defineret en pulje af felter, som denne integration åbner op for, hvis man følger nedenstående flow.  
 
 
@@ -47,7 +46,7 @@ Kommunerne har defineret en pulje af felter, som denne integration åbner op for
 
 ---
 
-## 2. Vejledning
+## 3. Vejledning
 Som **Kitos Lokal admin** skal du:
 1. Gå i **”Lokal admin”** menuen.
 2. Vælg **”ISMS-leverandør”**.
@@ -109,7 +108,7 @@ Sidste skridt er at kontakte jeres ISMS-Leverandør og fortælle, at I ønsker d
 
 ---
 
-## 2.1 Hvad skal jeres ISMS-Leverandør gøre?
+## 4. Hvad skal jeres ISMS-Leverandør gøre?
 - Sidste skridt er at kontakte jeres ISMS-Leverandør og fortælle, at I ønsker denne integration sat op.  
     - **Dokumentation til leverandør:**  
       [https://os2web.atlassian.net/wiki/spaces/KITOS/pages/3185967112/13.4.0](https://os2web.atlassian.net/wiki/spaces/KITOS/pages/3185967112/13.4.0)
