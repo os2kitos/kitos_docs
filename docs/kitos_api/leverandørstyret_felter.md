@@ -1,5 +1,5 @@
 ---
-title: ISMS Ansvarlig
+title: Leverandørstyret felter
 layout: default
 nav_order: 4 
 parent: Kitos Api
