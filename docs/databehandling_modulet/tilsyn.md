@@ -1,5 +1,5 @@
 ---
-title: Tilsyb
+title: Tilsyn
 layout: default
 nav_order: 4
 parent: Databehandling modulet
