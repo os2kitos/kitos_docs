@@ -110,7 +110,6 @@ Tryk på "Tilføj underdatabehandler".
 Der åbnes herefter en pop-up med mulighed for at registrere: 
 
 <br>
-<br>
 
 - Underdatabehandler (her kan du søge på navn eller CVR-nr.) 
 
