@@ -63,4 +63,6 @@ Bemærk: Hvis man ikke vælger, at en kontrakt skal afgøre om databehandlingen 
 
 <br>
 
+<br>
+
 Databehandlingens **status** kan ses i feltet "Status" på fanen "Forside" samt i kolonnen "Status" (Markeret kontrakt) på overblikssiden i Databehandlermodulet. 
