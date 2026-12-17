@@ -1,6 +1,5 @@
-
 ---
-title: Cerivo 2
+title: Leverandørstyret felter - CERIVO
 layout: default
 nav_order: 6
 parent: Kitos Api
