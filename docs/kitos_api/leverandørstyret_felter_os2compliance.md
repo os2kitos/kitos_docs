@@ -9,10 +9,11 @@ parent: Kitos Api
 
 *Sidst opdateret: 30.10.2026*  
 - Kitos PO: (miol@balk.dk)
-- Cerivo support: support@cerivo.com
 
-  
-## Baggrund
+
+## Introduktion
+
+Start med at kontakte jeres ISMS-leverandør OS2Compliance og forhør om muligheden for opsætning af integrationen.
 
 I KITOS er der indført et **Supplier-begreb**, som gør det muligt for ISMS-leverandøren **OS2Compliance** at sende data til KITOS.
 
