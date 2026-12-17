@@ -25,7 +25,7 @@ Denne funktionalitet kan bruges af alle kommuner sammen med alle leverandører, 
 
 ---
 
-### 2. Udvalgte felter der kan modtages data på pr. 03.11.25
+### 2. Udvalgte felter der kan modtages data på pr. 03.11.26
 Kommunerne har defineret en pulje af felter, som denne integration åbner op for, hvis man følger nedenstående flow.  
 
 
@@ -111,8 +111,8 @@ Sidste skridt er at kontakte jeres ISMS-Leverandør og fortælle, at I ønsker d
       [https://os2web.atlassian.net/wiki/spaces/KITOS/pages/3185967112/13.4.0](https://os2web.atlassian.net/wiki/spaces/KITOS/pages/3185967112/13.4.0)
 - Jeres ISMS-Leverandør skal være oprettet som organisation i Kitos.  
     - Er de ikke oprettet, skal de henvende sig til Kitos sekretariatet og bede om oprettelse: info@kitos.dk
-- ISMS-Leverandøren skal oprette en **API-Bruger** i sin organisation i Kitos.  
-    - Det er denne API-bruger, som styrer integrationen for de kommuner, som har valgt den givne ISMS-leverandør i **LOKAL ADMIN-menuen**.
+- ISMS-Leverandøren skal have oprettet en **API-Bruger** i sin organisation i Kitos - Oprettelse sker ved kontakt til info@kitos.dk.  
+    - Det er denne API-bruger, som styrer integrationen for de kommuner, som har valgt den givne ISMS-leverandør i **LOKAL ADMIN-menuen**. 
 
 <br> 
-Senest opdateret: 03.11.25 – Kitos PO: miol@balk.dk
+Senest opdateret: 03.11.26 – Kitos PO: miol@balk.dk
