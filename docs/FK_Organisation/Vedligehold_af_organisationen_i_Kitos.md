@@ -41,16 +41,17 @@ flytte rundt på enheden. Når du er færdig med omstruktureringen, trykker du p
 <br>
 <p style="margin-bottom:20px;">
 <img width="854" height="730" alt="image" src="https://github.com/user-attachments/assets/047039c1-8215-48a9-b7dd-2e6d00167617" />
-<p/>
+</p>
 <br>
+
 
 Du flytter enhederne rundt ved at "trække" med musen i de små prikker som fremgår ud fra enhederne:
 
 <br>
 <p style="margin-bottom:20px;">
 <img width="618" height="595" alt="image" src="https://github.com/user-attachments/assets/b58f1997-1ac9-44f9-9782-12a62b6d812d" />
-</p>
 
+</p>
 
 
 
@@ -74,7 +75,7 @@ Så får man følgende billede hvor man kan se enhedens registreringer og slette
 <br>
 <p style="margin-bottom:20px;">
 <img width="2299" height="1217" alt="image" src="https://github.com/user-attachments/assets/2d57fd5d-d46a-4876-a740-838d30dde254" />
-<p/>
+</p>
 <br>
 
 Det er også i dette skærmbillede, at man kan redigere en enhed. 
@@ -97,8 +98,8 @@ data:
 <br>
 <p style="margin-bottom:60px;">
 <img width="2059" height="1225" alt="image" src="https://github.com/user-attachments/assets/7e553271-43e7-4707-a1a3-9e730b46501c" />
-<p/>
-<p/>
+</p>
+</p>
   
 **Ændre overordnet enhed**
 <br>
@@ -107,7 +108,7 @@ organisationshierarkiet ud og vælge en ny overordnet enhed.
 
 <p style="margin-bottom:20px;">
 <img width="2050" height="620" alt="image" src="https://github.com/user-attachments/assets/198ed15f-ebf2-4ef5-8b03-b0689c857704" />
-<p/>
+</p>
 <br>
 
 
@@ -119,7 +120,7 @@ Det sker via de 3 små prikker i menuen herunder:
 
 <p style="margin-bottom:20px;">
 <img width="2523" height="560" alt="image" src="https://github.com/user-attachments/assets/a6b1b4a4-189f-4142-bb68-d655cb382311" />
-<p/>
+</p>
 <br>
 
 Og herefter kan man indtaste data for den nye underenhed:
@@ -127,7 +128,7 @@ Og herefter kan man indtaste data for den nye underenhed:
 <br>
 <p style="margin-bottom:20px;">
 <img width="1836" height="851" alt="image" src="https://github.com/user-attachments/assets/582c9fcb-7946-4f97-96e1-549ee330f2da" />
-<p/>
+</p>
 <br>
 
 
@@ -142,7 +143,7 @@ Det foregår i Rediger enhed som du finder øverst i højre hjørne af skærmen:
 <br>
 <p style="margin-bottom:20px;">
 <img width="2484" height="1207" alt="image" src="https://github.com/user-attachments/assets/1e868c6e-ed31-4c92-8c31-e12a76303ad0" />
-<p/>
+</p>
 <br>
 
 Her kan man først vælge hvem man vil overføre registreringerne til og efterfølgende markere de valgt eller vælge at overføre alle.
@@ -152,7 +153,7 @@ man navigere til, da det er aktive links:
 <br>
 <p style="margin-bottom:20px;">
 <img width="2484" height="1207" alt="image" src="https://github.com/user-attachments/assets/a6223c9a-e42f-443e-ad95-97cf26d0527f" />
-<p/>
+</p>
 <br>
 
 Her har man så mulighed for at vælge enkelte eller alle registreringer ved at sætte
@@ -170,7 +171,7 @@ Det foregår i samme skærmbillede som overfor, som du finder under knappen Redi
 <br>
 <p style="margin-bottom:20px;">
 <img width="2539" height="1208" alt="image" src="https://github.com/user-attachments/assets/d51fcd98-856e-4a8c-b21d-91845230cfd8" />
-<p/>
+</p>
 <br>
 
 Her har man så mulighed for at vælge enkelte eller alle registreringer ved at sætte
