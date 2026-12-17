@@ -1,7 +1,7 @@
 ---
 title: OS2 Compliance integration
 layout: default
-nav_order: 7
+nav_order: 3
 parent: Kitos Api
 ---
 
