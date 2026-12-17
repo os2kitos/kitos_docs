@@ -50,14 +50,6 @@ Du flytter enhederne rundt ved at "trække" med musen i de små prikker som frem
 <p style="margin-bottom:20px;">
 <img width="618" height="595" alt="image" src="https://github.com/user-attachments/assets/b58f1997-1ac9-44f9-9782-12a62b6d812d" />
 <p/>
-<br>
-
-
-
-
-
-
-
 
 
 
