@@ -6,10 +6,7 @@ parent: Kitos Api
 ---
 
 # KITOS Guide
-
-| Owner | Karen Syppli Hansen |
-|---|---|
-| Tags | |
+- Cerivo support: support@cerivo.com
 
 Guide til integration mellem Kitos og Cerivo. De felter som i dag er låst i Cerivo og trækkes over fra Kitos er følgende:
 
