@@ -72,14 +72,15 @@ Som **Kitos Lokal admin** skal du:
 ### Indstilling af felter
 Her kan der vælges om de specifikke felter skal
 - Styres af ISMS leverandøren – Felt låses i Kitos
-- Styres af kommunen
+- Styres af kommunen - Data hentes ikke fra leverandøren
 - Delt adgang - Delt adgang betyder feltet kan redigeres i begge systemer.
 OBS! Delt adgang anbefales KUN som indstilling, for at få adgang til et låst ved en leverandør hvor integrationen
 fejler. Når et felt kan redigeres to steder, giver det en dårlig governance med risiko for lav datakvalitet.
 Når der ændres indstilling for et felt, bevares data i Kitos systemet.
 
 
-Når leverandøren er tilføjet, vises den på listen herunder. Leverandøren har nu tilladelse til at skrive ind i de udvalgte – nu låste – felter.
+Når leverandøren er tilføjet som "ISMS Ansvarlig", vises den på listen herunder. 
+Leverandøren har nu tilladelse til at skrive ind i de udvalgte felter.
 
 
 
@@ -93,8 +94,8 @@ Når leverandøren er tilføjet, vises den på listen herunder. Leverandøren ha
 Det er også her, man sletter/afbryder integrationen med leverandøren ved at trykke på **slet-ikonet (skraldespanden)**.
 
 **Hvad sker der, når forbindelsen brydes og genetableres?**
-- Hvis forbindelsen brydes, bevares data i Kitos, men felterne låses op og styres nu igen i Kitos.
-- Vederes felter igen og styres nu af den udvalgte ISMS-Leverandør.
+- Hvis forbindelsen brydes, bevares data i Kitos, men felterne låses op for redigering i Kitos.
+-  Ved genetablering deaktiveres felter igen i Kitos og styres af den udvalgte ISMS-Leverandør
 
 **Sådan ser et låst felt ud i Kitos:**  
 <img width="1866" height="488" alt="ISMS4" src="https://github.com/user-attachments/assets/0ec42cd8-eda3-4d6a-a049-e1f7d22d8a00" />
