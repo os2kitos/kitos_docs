@@ -39,13 +39,11 @@ Navngiv din registrering/databehandleraftale.
 <br>
 
 Klik Gem eller Gem og gå til registrering for at komme til forsiden af databehandlingen.
-## Databehandling – fanen ”Forside”
 
 Herefter ledes du til fanen "Forside" og du kan navigere videre og udfylde felter under de øvrige faner:
 
 - IT Systemer 
-- Kontrakter <img width="1920" height="559" alt="Billede  Databehandlemodulet overblik" src="https://github.com/user-attachments/assets/7dd1a389-6b84-4362-8805-f895a7f159a7" />
-
+- Kontrakter 
 - Tilsyn
 - Databehandlingsroller
 - Advis
