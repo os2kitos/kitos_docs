@@ -4,67 +4,111 @@ layout: default
 nav_order: 2
 parent: Databehandling modulet
 ---
- 
-## Databehandling - forsiden
+ <br>
+<br>
+<img width="1919" height="843" alt="Billede  Databehandlemodulet Forside registrering" src="https://github.com/user-attachments/assets/20b65ba1-897a-4595-8dc1-98bb12295838" />
 
-Menuen på forsiden:
+<br>
+<br>
 
-<!-- INDSÆT BILLEDE: Menuen i databehandlingsmodulet -->
+## Databehandling – fanen ”Forside” 
 
-### Navn
+Gennemgang af felter på forsiden: 
 
-Er fuldt med fra oprettelsen af denne registrering.
+### Feltet ”Navn” 
 
-### Sidst redigeret: Bruger og Sidst redigeret: Dato
+Er fuldt med fra oprettelsen af denne registrering. 
 
-Disse felter er visningsfelter, der angiver hvem der sidst har redigeret i registreringen og hvornår.
+### Feltet ”Dataansvarlig” 
 
-### Status
+Hvem er den dataansvarlige? – regulerer om der skal indgås en databehandleraftale. Det er eks. muligt at vælge ”Kommune er selv dataansvarlig”. 
 
-Dette felt er et visningsfelt, der viser om databehandlingen har status aktiv eller ikke aktiv.
+### Feltet ”Dataansvarlig bemærkning” 
 
-En databehandlerregistrering har status aktiv, såfremt der ikke er registreret en kontrakt under Kontraktfanen. Eller at der er registreret en kontrakt under Kontrakt-fanen og denne har status Gyldig.
+Bemærkninger vedrørende databehandler-konstruktionen. 
 
-En databehandlerregistrering har status ikke-aktiv, såfremt der er registreret en kontrakt under Kontrakt-fanen, som har status ikke-gyldig.
+### Feltet ”Status” 
 
-Hvis databehandlerregistreringen har status ikke-aktiv, kan man ved at trykke på den lille firkant til højre i status-feltet se en forklaring på, hvorfor databehandlerregistreringen har status ikke-aktiv.
+Dette felt er et visningsfelt, der viser om databehandlingen har status aktiv eller ikke aktiv. 
 
-### Dataansvarlig
+En databehandlerregistrering har status aktiv, såfremt der ikke er registreret en kontrakt under Kontraktfanen. Eller at der er registreret en kontrakt under Kontrakt-fanen og denne har status Gyldig. 
 
-Hvem er den dataansvarlige? – regulerer om der skal indgås en databehandleraftale.
+En databehandlerregistrering har status ikke-aktiv, såfremt der er registreret en kontrakt under Kontrakt-fanen, som har status ikke-gyldig. 
 
-### Databehandleraftale indgået
+Hvis databehandlerregistreringen har status ikke-aktiv, kan man ved at trykke på den lille firkant til højre i status-feltet se en forklaring på, hvorfor databehandlerregistreringen har status ikke-aktiv. 
 
-- **Ja:** DBA er indgået.
-- **Nej:** DBA er ikke indgået – endnu.
-- **Ikke relevant:** Der skal ikke indgås en DBA, og der behøves herefter ikke udfyldt flere felter i modulet.
+### Felterne ”Sidst redigeret: Bruger” og ”Sidst redigeret: Dato” 
 
-### Bemærkning
+Disse felter er visningsfelter, der angiver hvem der sidst har redigeret i registreringen og hvornår. De udfyldes automatisk når der foretages ændringer. 
 
-Vedrørende databehandler-konstruktionen.
+### Afkrydsningsboks ”Gennemtving deaktivering” 
 
-### Overførsel til usikre 3. lande
+Anvendes til at sikre deaktivering. 
 
-- **Ja:** Der overføres persondata til usikre 3. lande.
-- **Nej:** Der overføres ikke persondata til usikre 3. lande.
+### Feltet ”Ansvarlig organisationsenhed” 
 
-### Overførselsgrundlag
+Vælg ansvarlig enhed. Tilgængelige enheder hentes fra organisationsmodulet. 
 
-Hvad er overførselsgrundlaget for aftalen.
+### Feltet ”Databehandleraftale indgået” 
 
-### Databehandler
+- Ja: DBA er indgået. 
 
-Hvem er databehandleraftalen indgået med?
+- Nej: DBA er ikke indgået – endnu. 
 
-Vælg fra listen over leverandører. Du kan søge på navn og på CVR-nr.
+- Ikke relevant: Der skal ikke indgås en DBA, og der behøves herefter ikke udfyldt flere felter i modulet. 
 
-### Underdatabehandlere
+### Feltet "Dato for indgåelse af databehandleraftale" 
 
-Her kan du angive, om der er underdatabehandlere koblet til denne databehandlerregistrering – angivet med værdierne ja/nej/blank.
+Her skrives dato. 
 
-Hvis du har valgt **Ja**, åbner der i en pop-up mulighed for at registrere:
+### Feltet "Databehandleraftale bemærkning" 
 
-- Underdatabehandler (her kan du søge på navn eller CVR-nr.)
-- Overførselsgrundlag
-- Om der sker overførsel til usikkert 3. land
-- Hvilket land der i givet fald er tale om
+Dette er et felt med plads til korte interne noter som kan være relevante i det fremtidige arbejde. 
+
+### Rubrikken overførselsgrundlag 
+
+Her anføres overførselsgrundlaget for aftalen. Der kan vælges imellem: 
+
+- Ikke relevant 
+
+- EU-US Data Privacy Framework 
+
+- EU's standard kontrakt/standard 
+
+- Contract clauses 2022 
+
+- Privacy Shield 
+
+- Andet 
+
+- Intet 
+
+- Binding coporate rules/BCR 
+
+- EU og EØS 
+
+### Rubrikken "Databehandler" 
+
+Hvem er databehandleraftalen indgået med? 
+
+Vælg fra listen over leverandører i Kitos. Du kan søge på navn og på CVR-nr. 
+
+Hvis leverandøren skal tilføjes skal du oprette den via sekretariatet. 
+
+### Rubrikken "Underdatabehandlere" 
+
+Her kan underdatabehandlere tilføjes. 
+
+Tryk på "Tilføj underdatabehandler". 
+
+Der åbnes herefter en pop-up med mulighed for at registrere: 
+
+- Underdatabehandler (her kan du søge på navn eller CVR-nr.) 
+
+- Overførselsgrundlag 
+
+- Om der sker overførsel til usikkert 3. land (Ja eller nej) 
+
+- Hvilket land der i givet fald er tale om 
+
+> **[Billede indsættes her]** <img width="1919" height="843" alt="Billede  Databehandlemodulet Forside registrering" src="https://github.com/user-attachments/assets/203e2523-1555-42ba-9892-81dcb6b51dda" />
