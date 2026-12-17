@@ -95,13 +95,9 @@ For hvert felt kan du vælge mellem tre indstillinger:
 
 Opsætningen i CERIVO foretages af leverandøren.
 
-Kontakt CERIVO Support:
+Kontakt CERIVO Support: [support@cerivo.com](mailto:support@cerivo.com)
 
-[support@cerivo.com](mailto:support@cerivo.com)
-
-En bruger med **CS-rollen** i CERIVO kan aktivere funktionen:
-
-**Push data into Kitos**
+En bruger med **CS-rollen** i CERIVO kan aktivere funktionen: **Push data into Kitos**
 
 Når funktionen er aktiveret, kan CERIVO sende data til KITOS.
 
@@ -220,6 +216,28 @@ Mulige værdier:
 - [Vejledning til leverandørtildelte felter i KITOS](https://os2web.atlassian.net/wiki/spaces/KITOS/pages/3590684675/Vejledning+til+leverand+r-tildelte+felter)
 - [KITOS API Swagger](https://kitos.dk/swagger/ui/index)
 
+
+
+
+## Leverandør henvendt
+
+CERIVO er oprettet med sin egen organisation i KITOS.
+
+Til denne organisation skal der knyttes en API-bruger, som kan sende data til de kommuner, der har valgt Cerivo som ISMS-leverandør i KITOS.
+
+Der skal derfor ikke oprettes en API-bruger i hver enkelt kommune. Kommunen skal blot angive **Cerivo** som sin ISMS-leverandør i KITOS.
+
+### Det betyder:
+
+- ✅ Ingen lokal API-bruger skal oprettes i den enkelte kommune.
+- ✅ Kommunen skal alene vælge **Cerivo** under **LOKAL ADMIN → ISMS-leverandør**.
+- ✅ Cerivo kan herefter sende data direkte til kommunens KITOS.
+
+### Hvordan sikres det, at Cerivo skriver til de rigtige kommuner?
+
+Cerivo er ansvarlig for at sende data til de korrekte kommuner via kommuneID. 
+KITOS validerer, at kommunen har valgt Cerivo som ISMS-leverandør, før de leverandørstyrede felter kan opdateres. 
+Dermed modtager hver kommune kun sine egne data.
 ### Support
 
 **KITOS:** [info@kitos.dk](mailto:info@kitos.dk)
