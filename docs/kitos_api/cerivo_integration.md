@@ -1,5 +1,5 @@
 ---
-title: Cerivo integrationsguide
+title: Cerivo integration
 layout: default
 nav_order: 3
 parent: Kitos Api
