@@ -15,8 +15,7 @@ parent: Kitos Api
 
 Start med at kontakte jeres ISMS-leverandør OS2Compliance og forhør om muligheden for opsætning af integrationen.
 
-I KITOS er der indført et **Supplier-begreb**, som gør det muligt for ISMS-leverandøren **OS2Compliance** at sende data til KITOS.
-
+I KITOS er der indført et **Supplier-begreb**, som gør det muligt for ISMS-leverandøren **OS2Compliance** via feltbaseret autorisation, at sende PUSH data til KITOS.
 Kommunen kan vælge at gøre OS2Compliance til **masterdatakilde** for udvalgte felter. Når OS2Compliance er valgt som master, bliver de pågældende felter låst for redigering i KITOS.
 
 ### Hvilke felter understøttes?
