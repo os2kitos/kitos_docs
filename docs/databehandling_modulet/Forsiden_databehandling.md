@@ -100,8 +100,17 @@ Hvis leverandøren skal tilføjes skal du oprette den via sekretariatet.
 Her kan underdatabehandlere tilføjes. 
 
 Tryk på "Tilføj underdatabehandler". 
+<br>
+<br>
+
+<img width="1645" height="343" alt="Billede  Databehandlemodulet tryk tilføj underdatabehandler" src="https://github.com/user-attachments/assets/14d50717-e5e3-4c5e-9faf-9b612aa2445e" />
+<br>
+<br>
 
 Der åbnes herefter en pop-up med mulighed for at registrere: 
+
+<br>
+<br>
 
 - Underdatabehandler (her kan du søge på navn eller CVR-nr.) 
 
@@ -111,4 +120,8 @@ Der åbnes herefter en pop-up med mulighed for at registrere:
 
 - Hvilket land der i givet fald er tale om 
 
-> **[Billede indsættes her]** <img width="1919" height="843" alt="Billede  Databehandlemodulet Forside registrering" src="https://github.com/user-attachments/assets/203e2523-1555-42ba-9892-81dcb6b51dda" />
+<br>
+<br>
+
+
+<img width="1498" height="687" alt="Billede  Databehandlemodulet udfyld felter underdatabehandler" src="https://github.com/user-attachments/assets/5d808382-9ee4-475b-94b7-ea89f1a0caa3" />
