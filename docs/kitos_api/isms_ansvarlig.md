@@ -7,7 +7,6 @@ parent: Kitos Api
 
 
 Vejledning til funktionen *ISMS Ansvarlig* i Lokal Admin menuen.
-ISMS-ansvarlig er en integrationsrolle en leverandør kan få tilknyttet, så leverandøren kan PUSHE data ind til Kitos. Der er altså tale om en integration som sender data et eksternt system til KITOS.
 
 
 ## ISMS-Ansvarlig i Kitos
@@ -21,9 +20,9 @@ ISMS-ansvarlig er en integrationsrolle en leverandør kan få tilknyttet, så le
 ## ISMS-Leverandører i Kitos
 
 ### 1 ISMS Supplier rettigheden
-Der er i Kitos indført en ny **”Supplier”** rettighed, som via feltbaseret autorisation, kan give rettigheder til en udvalgt ISMS-leverandør kan være *master* på udvalgte felter i Kitos.  
-Dette betyder, at en Kitos-kommune kan vælge at modtage data fra sin ISMS-leverandør på udvalgte felter, som dermed bliver låst for redigering i Kitos.  
+ISMS-ansvarlig er en integrationsrolle en leverandør kan få tilknyttet, så leverandøren  via feltbaseret autorisation, kan PUSHE data ind til Kitos. Der er altså tale om en integration som sender data et eksternt system til KITOS.
 
+Dette betyder, at en Kitos-kommune kan vælge at modtage data fra sin ISMS-leverandør på udvalgte felter, som dermed bliver låst for redigering i Kitos.  
 Denne funktionalitet kan bruges af alle kommuner sammen med alle leverandører, som er oprettet som organisation i Kitos.  
 
 ---
