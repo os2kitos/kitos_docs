@@ -53,6 +53,8 @@ Du flytter enhederne rundt ved at "trække" med musen i de små prikker som frem
 <br>
 
 ## Redigering og sletning af organisationsenheder
+## Flytning af organisationsenheder
+
 
 <br>
 I Organisationsmodulet kan man slette organisationsenheder, der er oprettet i Kitos (
