@@ -34,9 +34,9 @@ Her kan man se om der er en kontrakt tilknyttet til databehandlingsregistreringe
 Det er muligt at klikke og komme direkte over på kontraktens forside. 
 <br>
 Ved klik på tilbageknappen i browseren kommer man retur til databehandleregistreringen. 
-**Bemærk at selve tilknytningen mellem en kontrakt og en databehandlingsregistrering skal udføres under kontrakten i Kontraktmodulet.** Derefter vil den blive vist her i Databehandlermodulet. 
+**Bemærk** at selve tilknytningen mellem en kontrakt og en databehandlingsregistrering skal udføres under kontrakten i Kontraktmodulet.** Derefter vil den blive vist her i Databehandlermodulet. 
 <br>
-Man kan vælge, om man vil markere om en kontrakt skal være afgørende for, om en databehandlerregistrering skal have **status aktiv/ikke-aktiv**. 
+Man kan vælge, om man vil markere om en kontrakt skal være afgørende for, om en databehandlerregistrering skal have status aktiv/ikke-aktiv.  
 
 Hvis man her vælger, at en kontrakt skal afgøre om databehandlerregistreringen skal have status aktiv/ikke-aktiv, så vil databehandlerregistreringen få status aktiv, såfremt den markerede kontrakt er gyldig. 
 
