@@ -1,70 +1,94 @@
-# Vejledningen til Supplier begrebet i forbindelse med ISMS-Leverandøren OS2Compliance
+---
+title: Leverandørstyret felter - OS2Compliance
+layout: default
+nav_order: 7
+parent: Kitos Api
+---
 
-*Kitos PO: miol@balk.dk – 02.09.2026*
+# Leverandørstyrede felter i KITOS - OS2Compliance guide
 
-Start med at kontakte jeres ISMS-leverandør OS2Compliance og forhør om muligheden for opsætning af integrationen.
+*Sidst opdateret: 30.10.2026*  
+- Kitos PO: (miol@balk.dk)
+- Cerivo support: support@cerivo.com
 
-Der er I Kitos indført et nyt ”Supplier” begreb som kan give OS2Compliance ”Master” rettighed på udvalgte felter i Kitos. Det betyder en Kitos kommune, kan vælge at modtage data fra OS2Compliance på udvalgte felter, som dermed bliver låst for redigering i Kitos.
+  
+## Baggrund
 
-På sigt er visionen at videreudvikle funktionaliteten, så man som kommune selv kan udvælge specifikke felter, men samspillet pr. d.d. er på en gruppe af felter ”alt eller intet”.
+I KITOS er der indført et **Supplier-begreb**, som gør det muligt for ISMS-leverandøren **OS2Compliance** at sende data til KITOS.
 
-Pr. 03.11.25 omhandler det følgende felter:
+Kommunen kan vælge at gøre OS2Compliance til **masterdatakilde** for udvalgte felter. Når OS2Compliance er valgt som master, bliver de pågældende felter låst for redigering i KITOS.
 
-- *Databehandlermodul - Tilsynsfanen - gennemført tilsyn; ja/nej*
-- *Databehandlermodul - Tilsynsfanen - gennemført tilsyn; dato dd.mm.åååå*
-- *Databehandlermodul - Tilsynsfanen - Bemærkninger til tilsyn*
-- *Databehandlermodul - Tilsynsfanen - Link til tilsynsrapport – Nyt felt i Kitos*
-- *GDPR-fanen - Forretningskritisk system (Kritikalitet) – Nyt felt i Kitos*
-- *GDPR-fanen - Hvad viste seneste risikovurdering*
-- *Kitos system modul - Forsiden - Benyttes der AI*
+### Hvilke felter understøttes?
 
-## Sådan aktiveres integrationen i Kitos
+Pr. 30.10.2026 omfatter integrationen følgende felter:
 
-Kommunerne vælger deres ISMS-Leverandør under LOKAL ADMIN menuen i fanen ISMS leverandør.
+**Databehandlingsmodulet – Tilsynsfanen**
+- Gennemført tilsyn (Ja/Nej)
+- Dato for gennemført tilsyn
+- Bemærkninger til tilsyn
+- Link til tilsynsrapport (nyt felt i KITOS)
 
-*LOKAL ADMIN → ISMS-leverandør → Tilføj*
+**IT-systemmodulet – Systemforsiden**
+- Forretningskritisk system (kritikalitet)
+- Benyttes der AI?
 
-```text
-[INDSÆT BILLEDE HER]
-```
+**GDPR-fanen**
+- Hvad viste seneste risikovurdering?
 
-Når der klikkes tilføj får kommunen mulighed for at vælge OS2Compliance. Her vises også et overblik over hvilke Kitos felter der låses og som ISMS-leverandøren bliver MASTER på.
+---
 
-Når OS2Compliance er valgt, låses felterne med det samme og OS2Compliance har mulighed for at skrive ind i felterne, uden de behøver at oprette en API-Bruger i din kommune. Kontakt herefter OS2Compliance og bed dem om at sende data til jeres Kitos.
+## Opsætning i KITOS
 
-## Hvilke data overføres?
+### 1. Åbn ISMS-leverandør
 
-### Gennemført tilsyn
+Som **Lokal Admin** skal du:
 
-Registreres i tilsynsfanen og vises i kolonneoverblikket som ja/nej i Databehandler modulet.
+1. Logge ind i KITOS.
+2. Åbne menuen **Lokal admin**.
+3. Vælge **ISMS-leverandør**.
 
-```text
-[INDSÆT BILLEDE HER]
-```
 
-### Anvendelse af AI
+<img width="1911" height="614" alt="image" src="https://github.com/user-attachments/assets/6a5d33ca-cb66-4a6d-80ea-c899b386ef23" />
 
-Systemforsiden
+<br>
 
-```text
-[INDSÆT BILLEDE HER]
-```
+### 2. Tilføj OS2Compliance som leverandør
 
-### Kritikalitet
+1. Klik på den blå **+ TILFØJ**-knap.
+2. Vælg **OS2Compliance** fra listen over leverandører.
+3. Bekræft tilføjelsen.
 
-GDPR fanen
 
-```text
-[INDSÆT BILLEDE HER]
-```
+<img width="1882" height="688" alt="image" src="https://github.com/user-attachments/assets/cb169cfb-257a-427d-9331-72aca977c388" />
+<br>
 
-### Risikovurdering
+Når OS2Compliance er valgt, kan kommunen konfigurere, hvilke felter der skal udveksles data på.
 
-GDPR fanen
+### 3. Indstil felter
 
-```text
-[INDSÆT BILLEDE HER]
-```
+Klik på **Indstil felter**.
+
+
+<img width="1886" height="813" alt="image" src="https://github.com/user-attachments/assets/1b4942eb-40cd-407a-9308-16ee98d8e662" />
+
+<br>
+
+
+For hvert felt kan du vælge mellem tre indstillinger:
+
+| Indstilling | Betydning |
+|---|---|
+| **Leverandør** | Feltet styres af OS2Compliance og låses for redigering i KITOS. |
+| **Kommune** | Feltet styres og vedligeholdes af kommunen i KITOS. |
+| **Delt** | Feltet kan redigeres i både OS2Compliance og KITOS. |
+
+> **OBS! Delt adgang anbefales kun som en midlertidig løsning**, hvis integrationen fejler, og kommunen har behov for at redigere et låst felt.
+>
+> Når et felt kan redigeres i to systemer, øges risikoen for dårlig datakvalitet og uklar dataansvarlighed.
+
+**Bemærk:** Når indstillingen for et felt ændres, bevares de eksisterende data i KITOS.
+
+
 
 ## Dokumentation
 
@@ -92,4 +116,6 @@ Der skal derfor ikke oprettes en API-bruger i hver enkelt kommune. Kommunen skal
 
 ### Hvordan sikres det, at OS2Compliance skriver til de rigtige kommuner?
 
-OS2Compliance er ansvarlig for at sende data til de korrekte kommuner via kommuneID. KITOS validerer, at kommunen har valgt OS2Compliance som ISMS-leverandør, før de leverandørstyrede felter kan opdateres. Dermed modtager hver kommune kun sine egne data.
+OS2Compliance er ansvarlig for at sende data til de korrekte kommuner via kommuneID. 
+KITOS validerer, at kommunen har valgt OS2Compliance som ISMS-leverandør, før de leverandørstyrede felter kan opdateres. 
+Dermed modtager hver kommune kun sine egne data.
