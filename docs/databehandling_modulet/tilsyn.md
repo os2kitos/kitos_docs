@@ -44,7 +44,9 @@ Til tilsyn generelt.
 
 Hvilken type revisionsrapport modtager kommunen fra databehandleren. 
 
-Bemærk at hvis kommunen er medlem af Det fælleskommunale Databehandlersekretariat, DBS, så bør I sætte jer særskilt ind den tekniske understøttelse af samspillet mellem OS2 Kitos og DBS. 
+<br>
+
+Bemærk at hvis kommunen er medlem af **Det fælleskommunale Databehandlersekretariat, DBS,** så bør I sætte jer særskilt ind den tekniske understøttelse af samspillet mellem OS2 Kitos og DBS. 
 
 ### Rubrikken "Gennemførte og kommende tilsyn" 
 
