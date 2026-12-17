@@ -55,8 +55,11 @@ Hvis den markerede kontrakt ikke er gyldig, vil databehandlerregistreringen få 
 
 <br>
 
-Bemærk: Hvis man ikke vælger, at en <img width="1897" height="673" alt="Billede  Databehandlemodulet fanen IT kontrakter" src="https://github.com/user-attachments/assets/cae5c236-acee-4292-9107-088299eea95f" />
-kontrakt skal afgøre om databehandlingen er aktiv, vil databehandlerregistreringens status være aktiv. 
+Bemærk: Hvis man ikke vælger, at en kontrakt skal afgøre om databehandlingen er aktiv, vil databehandlerregistreringens status være aktiv. 
+
+<br>
+
+<img width="1897" height="673" alt="Billede  Databehandlemodulet fanen IT kontrakter" src="https://github.com/user-attachments/assets/cae5c236-acee-4292-9107-088299eea95f" />
 
 <br>
 
