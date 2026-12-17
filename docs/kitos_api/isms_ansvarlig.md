@@ -54,12 +54,14 @@ Som **Kitos Lokal admin** skal du:
 <img width="1902" height="700" alt="ISMS-supplier" src="https://github.com/user-attachments/assets/04842d29-1544-4ee3-ab25-10450467d087" />
 
 <br>
-   
+<br>
+
 3. Klik på den blå **+TILFØJ** knap og vælg din ISMS-Leverandør fra listen.  
    - Hvis din ISMS-Leverandør **ikke** er på listen, skal I skrive til info@kitos.dk, så vi give leverandøren "Supplier rettigheden".
 
 <img width="1858" height="785" alt="image" src="https://github.com/user-attachments/assets/5eade950-9ee2-40d4-886e-16e363fdeaeb" />
 
+<br>
 <br>
 
 4. Når der er valgt en leverandør, kan felter der skal udveksles data på efterfølgende indstilles - Klik på "Indstil felter".
@@ -68,6 +70,8 @@ Som **Kitos Lokal admin** skal du:
 <img width="1537" height="893" alt="image" src="https://github.com/user-attachments/assets/bd237c02-cde4-4da0-b5bc-f7a69f26c1a9" />
 
 <br>
+<br>
+
 
 ### Indstilling af felter
 Her kan der vælges om de specifikke felter skal
