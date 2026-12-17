@@ -12,7 +12,7 @@ Vejledning til funktionen *ISMS Ansvarlig* i Lokal Admin menuen, som åbner op f
 ## Indhold
 1. ISMS-leverandør rettigheden
 2. Udvalgte felter der kan modtages data på
-3. Vejledning
+3. KITOS Vejledning
 4. Hvad skal jeres ISMS-Leverandør gøre?
  
 ---
@@ -43,7 +43,7 @@ Kommunerne har defineret en pulje af felter, som denne integration åbner op for
 
 ---
 
-## 3. Vejledning
+## 3. KITOS Vejledning
 Som **Kitos Lokal admin** skal du:
 1. Gå i **”Lokal admin”** menuen.
 2. Vælg **”ISMS-leverandør”**.
