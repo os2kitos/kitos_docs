@@ -5,6 +5,8 @@ nav_order: 7
 parent: FK Organisation
 ---
 
+
+
 # Vedligehold af organisationen i Kitos
 
 <br>
@@ -67,7 +69,7 @@ Sletning af en enhed sker ved, at man stiller sig på enheden, og dernæst trykk
 <br>
 <p style="margin-bottom:20px;">
 <img width="2541" height="773" alt="image" src="https://github.com/user-attachments/assets/50358e80-34d5-4a54-852d-489e206959a8" />
-<p/>
+</p>
 <br>
 
 Så får man følgende billede hvor man kan se enhedens registreringer og slette enheden. Før enheden slettes, skal det bekræftes en ekstra gang, se herunder:
@@ -99,7 +101,7 @@ data:
 <p style="margin-bottom:60px;">
 <img width="2059" height="1225" alt="image" src="https://github.com/user-attachments/assets/7e553271-43e7-4707-a1a3-9e730b46501c" />
 </p>
-</p>
+
   
 **Ændre overordnet enhed**
 <br>
