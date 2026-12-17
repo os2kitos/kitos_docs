@@ -7,11 +7,13 @@ parent: Kitos Api
 ---
 
 
-# Leverandørstyrede felter i KITOS - Cerivo guide**
+# Leverandørstyrede felter i KITOS - Cerivo guide
 
 *Sidst opdateret: 30.10.2026*  
-*Kontakt: Mikael (miol@balk.dk) og Karen (ksh@cerivo.com)*
+- Kitos PO: (miol@balk.dk)
+- Cerivo support: support@cerivo.com
 
+  
 ## Baggrund
 
 I KITOS er der indført et **Supplier-begreb**, som gør det muligt for ISMS-leverandøren **CERIVO** at sende data til KITOS.
