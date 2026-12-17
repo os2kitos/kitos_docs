@@ -29,6 +29,7 @@ Her kan man se om der er en kontrakt tilknyttet til databehandlingsregistreringe
 <br>
 <br>
 
+
 <img width="1897" height="673" alt="Billede  Databehandlemodulet fanen IT kontrakter" src="https://github.com/user-attachments/assets/6b2d9862-13ae-4f95-a29f-895698a69c61" />
 
 <br>
@@ -51,8 +52,12 @@ Man kan vælge, om man vil markere om en kontrakt skal være afgørende for, om 
 Hvis man her vælger, at en kontrakt skal afgøre om databehandlerregistreringen skal have status aktiv/ikke-aktiv, så vil databehandlerregistreringen få status aktiv, såfremt den markerede kontrakt er gyldig. 
 
 Hvis den markerede kontrakt ikke er gyldig, vil databehandlerregistreringen få status ikke-aktiv. 
+
 <br>
+
 Bemærk: Hvis man ikke vælger, at en <img width="1897" height="673" alt="Billede  Databehandlemodulet fanen IT kontrakter" src="https://github.com/user-attachments/assets/cae5c236-acee-4292-9107-088299eea95f" />
 kontrakt skal afgøre om databehandlingen er aktiv, vil databehandlerregistreringens status være aktiv. 
+
 <br>
+
 Databehandlingens **status** kan ses i feltet "Status" på fanen "Forside" samt i kolonnen "Status" (Markeret kontrakt) på overblikssiden i Databehandlermodulet. 
