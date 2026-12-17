@@ -1,3 +1,10 @@
+---
+title: OS2 Compliance integration
+layout: default
+nav_order: 7
+parent: Kitos Api
+---
+
 # Integration mellem OS2compliance og KITOS
 
 *Opdateret sidst: 16.03.26 – Nina B.*
@@ -40,9 +47,10 @@ Ved at klikke på ikonet vises et vindue midt på siden med adgang til en række
 
 Bemærk at du kun har adgang til denne funktion, hvis du har administratorrettigheder.
 
-```text
-[INDSÆT BILLEDE HER]
-```
+
+<img width="528" height="537" alt="image" src="https://github.com/user-attachments/assets/dff16d72-23f9-4a5e-917e-b50378baa43e" />
+
+<br>
 
 ### Rediger Indstillinger → ”Aktiver”
 
@@ -54,9 +62,6 @@ Denne fane giver mulighed for at tilpasse betegnelser på brugerfelter i modulet
 4. **”Navn for redigerbart brugerfelt driftsansvarlig”** – Klik i feltet og indtast den nye betegnelse for driftsansvarlig
 5. **”Gem”** – Klik på knappen nederst for at gemme indtastningen
 
-```text
-[INDSÆT BILLEDE HER]
-```
 
 ### Rediger Indstillinger → ”Kitos”
 
@@ -71,6 +76,7 @@ Denne fane giver mulighed for at tilpasse integrationen mellem OS2compliance og 
 7. **”Aktiver -> kilde til links”** – Klik i feltet hvor der åbnes en dropdown menu, vælg hvilken reference fra Kitos, der skal vises som link under aktiver for hhv.: *”Systemer → Lokale referencer → Dokumenttitel”* eller *”Systemer → systemforside → Referencer vedr. systemet”*
 8. **”Gem”** – Klik på knappen nederst for at gemme valg og aktivere integrationen.
 
-```text
-[INDSÆT BILLEDE HER]
-```
+<br>
+
+<img width="534" height="660" alt="image" src="https://github.com/user-attachments/assets/e7b35c17-1ced-4140-aed5-a99ac38d20cd" />
+
