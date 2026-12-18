@@ -27,25 +27,20 @@ For at til- eller fra vælge et modul skal du gøre følgende:
 
 - Klik på dit profilnavn i øverste højre hjørne og vælg undermenupunktet Lokal admin:
 
-```text
-[INDSÆT BILLEDE HER]
-```
+<br>
+
+<img width="2515" height="713" alt="image" src="https://github.com/user-attachments/assets/0bfa77fb-894c-4eb7-a3d0-428b5e791dd7" />
+
+<br>
 
 - Vælg det modul som du ønsker at administrere (IT-System, IT-Kontrakt eller Databehandling) - her er valgt systemmodulet som eksempel:
 
-```text
-[INDSÆT BILLEDE HER]
-```
+<br>
 
-Sæt eller fjern markering i feltet ”Medtag dette modul” alt efter hvilken handling, du ønsker at foretage. Det er også her, at du angiver, om der skal stå IT foran modulnavnet - feltet Brug 'IT' prefix.
+<img width="2513" height="569" alt="image" src="https://github.com/user-attachments/assets/8e2f2402-4a9a-4450-8fa5-9a386b3d0a98" />
 
-Det er også her, du kan vælge at skjule faneblade og felter i modulet.
+<br>
 
-Det gør du ved at folde feltet Faneblade og felter ud:
-
-```text
-[INDSÆT BILLEDE HER]
-```
 
 Her kan du så klikke de faner og felter af, du vil skjule - og bemærk, hvis et felt er skjult, er det selvfølgelig også skjult fra oversigtsbillederne samt fra excel-udtræk fra overbliksbillederne.
 
