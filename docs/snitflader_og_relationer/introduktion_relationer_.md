@@ -1,12 +1,12 @@
 ---
-title: Relationer og snitflader mellem systemer
+title: Introduktion til relationer og snitflader
 layout: default
 nav_order: 1
 parent: Snitflader og relationer
 ---
 
 
-## Relationer og snitflader mellem IT-systemer
+## Introduktion til relationer og snitflader
 
 ### Baggrund
 
