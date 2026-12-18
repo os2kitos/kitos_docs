@@ -13,5 +13,6 @@ Når der er behov for at redigere eller slette en relation – herunder hvilken 
 Klik på redigeringsikonet (blyanten) for at redigere eller tryk på "skraldespand" for at slette hele relationen.
 <br>
 
-<img width="1539" height="575" alt="image" src="https://github.com/user-attachments/assets/fbb0e4a8-e808-4287-af3d-1bf17dfb3da3" />
+<img width="1662" height="730" alt="image" src="https://github.com/user-attachments/assets/d094bcdf-848b-43db-b846-d777cfebca8a" />
+
 
