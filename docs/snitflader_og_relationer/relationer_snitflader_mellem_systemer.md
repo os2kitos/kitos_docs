@@ -61,7 +61,7 @@ Begrebet **relationer** anvendes i KITOS til at beskrive, hvordan to lokale IT-s
 
 <div style="margin-bottom: 2rem;">
 <img width="1961" height="983" alt="image" src="https://github.com/user-attachments/assets/c3a36144-1ef6-4c06-be77-835594b720ca" />
-<div/>
+</div>
 
 <br>
 
@@ -87,7 +87,9 @@ Endeligt er det muligt:
 - At beskrive relationens frekvens
 - Angive Dataretning
 - At angive, hvilken kontrakt relationen eventuelt er omfattet af
+  
 <br>
 
-**API dokumentation for relationer kan findes via API Swagger:** https://os2web.atlassian.net/wiki/spaces/KITOS/pages/2059796583/Swagger+dokumentation 
+**API dokumentation for relationer kan findes via API Swagger:** 
+https://os2web.atlassian.net/wiki/spaces/KITOS/pages/2059796583/Swagger+dokumentation 
 
