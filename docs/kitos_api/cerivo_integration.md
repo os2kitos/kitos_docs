@@ -40,7 +40,7 @@ Guide til integration mellem Kitos og Cerivo. De felter som i dag er låst i Cer
 
 For at sætte integrationen op mellem KITOS og Cerivo skal man bruge en API-bruger hos Kitos. Det står jer frit for, om I ønsker at stå for opsætningen selv (dertil kan vi sende jer en guide) eller giver os tilladelse til at kontakte Kitos Support på jeres vegne, da vi allerede har en aktiv API-bruger.
 
-Såfremt I ønsker at vi står for opsætningen kræver at, at I opretter vores Product Owner Ismar som bruger med administrator-adgang i jeres system. Efter integrationen er sat op kan I til enhver tid slette hende igen, uden det påvirker noget.
+Såfremt I ønsker at vi står for opsætningen kræver det, at I opretter vores Product Owner Ismar som bruger med administrator-adgang i jeres system. Efter integrationen er sat op kan I til enhver tid slette hende igen, uden det påvirker noget.
 
 - Ismar: ira@cerivo.com
 - Daniel: das@cerivo.com
