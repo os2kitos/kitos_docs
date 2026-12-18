@@ -48,7 +48,7 @@ I de enkelte modulers lokale opsætninger findes 3 overordnet faner.
 <br>
 
 
-### Lokal tilpasning af brugerfladen
+## Lokal tilpasning af brugerfladen
 
 Her kan du  klikke de faner og felter af, du vil skjule - og bemærk, hvis et felt er skjult, er det også skjult fra oversigtsbillederne samt fra excel-udtræk fra overbliksbillederne.
 
@@ -60,7 +60,7 @@ På tilsvarende måde er det muligt skjule faner og felter i kontrakt- og databe
 <br>
 Når et felt eller en hel fane er markeret, vises feltet og/eller fanen i brugergrænsefladen.
 
-### Lokal tilpasning af udfaldsrum
+## Lokal tilpasning af udfaldsrum
 
 <img width="2427" height="862" alt="image" src="https://github.com/user-attachments/assets/d97a5104-7a46-4e4e-82c2-7d1e2fd2f2db" />
 
@@ -104,7 +104,7 @@ Disse beskrivelser vises ved udfaldslisterne, enten i felter, under felter eller
 <img width="719" height="444" alt="image" src="https://github.com/user-attachments/assets/e348e71c-ed03-49ac-9ebf-74a8d5934c43" />
 
 
-### Lokal tilpasning af roller
+## Lokal tilpasning af roller
 
 På denne fane kan Lokal admin ændre i de roller kommunen ønsker at anvende til deres overblik.
 
