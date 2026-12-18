@@ -10,8 +10,7 @@ parent: Snitflader og relationer
 
 ### Baggrund
 
-Det kan være relevant at skabe overblik over hvilke IT-systemer, der er afhængige af hinanden, f.eks. ved at  
-det ene system trækker data fra det andet. Dette kan f.eks. være relevant, hvis man ønsker at arbejde  
+Det kan være relevant at skabe overblik over hvilke IT-systemer, der er afhængige af hinanden, f.eks. ved at det ene system trækker data fra det andet. Dette kan f.eks. være relevant, hvis man ønsker at arbejde  
 strategisk med, hvor ens systemer henter CPR- eller andre grunddata fra. Eller hvis man vil se, hvilke  
 konsekvenser det vil have at udfase et specifikt it-system.
 
