@@ -25,7 +25,7 @@ Det oplagte modul at starte med er IT-systemer. Og så i takt med kommunens udvi
 
 For at til- eller fra vælge et modul skal du gøre følgende:
 
-- Klik på dit profilnavn i øverste højre hjørne og vælg undermenupunktet Lokal admin:
+Klik på dit profilnavn i øverste højre hjørne og vælg undermenupunktet Lokal admin:
 
 <br>
 
@@ -33,7 +33,7 @@ For at til- eller fra vælge et modul skal du gøre følgende:
 
 <br>
 
-- Vælg det modul som du ønsker at administrere (IT-System, IT-Kontrakt eller Databehandling) - her er valgt systemmodulet som eksempel:
+Vælg det modul som du ønsker at administrere (IT-System, IT-Kontrakt eller Databehandling)
 
 <br>
 
@@ -41,7 +41,30 @@ For at til- eller fra vælge et modul skal du gøre følgende:
 
 <br>
 
+I de enkelte modulers lokale opsætninger findea 3 overordnet faner som gennemgås herunder.
 
-Her kan du så klikke de faner og felter af, du vil skjule - og bemærk, hvis et felt er skjult, er det selvfølgelig også skjult fra oversigtsbillederne samt fra excel-udtræk fra overbliksbillederne.
+<br>
+<img width="2479" height="955" alt="image" src="https://github.com/user-attachments/assets/67d76b24-8d6d-4eb2-8c3c-9e19de7d8b3f" />
+<br>
+
+
+### Lokal tilpasning af brugerfladen
+
+Her kan du  klikke de faner og felter af, du vil skjule - og bemærk, hvis et felt er skjult, er det også skjult fra oversigtsbillederne samt fra excel-udtræk fra overbliksbillederne.
 
 På tilsvarende måde er det muligt skjule faner og felter i kontrakt- og databehandlermodulet.
+
+<img width="2231" height="1031" alt="image" src="https://github.com/user-attachments/assets/55148d83-1915-4c78-95fd-52b1f1ac2e60" />
+
+
+<br>
+Når et felt eller en hel fane er markeret, vises feltet og/eller fanen i brugergrænsefladen.
+
+
+
+### Inkluder modulet IT-systemer. 
+På tilsvarende måde er det muligt skjule kontrakt- og databehandlermodulet.
+Øverst ses muligheden for at skjule/vise hele system modulet - Er feltet markeret vises systemmodulet.
+
+
+<img width="2495" height="661" alt="image" src="https://github.com/user-attachments/assets/65d636f8-07bf-45a2-9d03-49756e514518" />
