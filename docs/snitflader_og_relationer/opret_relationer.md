@@ -55,7 +55,9 @@ Relationer oprettes fra menupunktet ’Relationer’ under IT-systemer i anvende
 <br>
 <br>
 <div style="margin-bottom: 3rem;">
-<img width="1854" height="896" alt="image" src="https://github.com/user-attachments/assets/f6a0e63b-7a7e-4ed0-a5f1-7ad448b84d8b" />
+<img width="1700" height="601" alt="image" src="https://github.com/user-attachments/assets/7572890d-be84-4ed9-bbf8-63cbcb99d498" />
+
+
 
 </div>
 
@@ -63,9 +65,8 @@ Når man klikker på knappen ’Opret relation’ møder man følgende dialogbok
 <br>
 <br>
 
-
 <div style="margin-bottom: 3rem;">
-<img width="1276" height="868" alt="image" src="https://github.com/user-attachments/assets/46f41de6-656e-46fb-a6e1-0acde279ff76" />
+<img width="737" height="869" alt="image" src="https://github.com/user-attachments/assets/656576e8-7c19-453a-8f0a-ef8ed1862018" />
 </div>
 
 <br>
@@ -81,7 +82,9 @@ Det er muligt at fremsøge og markere hvilken konkret snitflade, der anvendes i 
 blandt de snitflader, som er registreret på det valgte udstillersystem.
 Hvis relationen f.eks. oprettes til Serviceplatformen, vil det være muligt at vælge snitflade blandt de mange
 snitflader fra Serviceplatformen, som er oprettet i Kitos. 
-<br>
+
+- **Feltet dataretning** <br>
+Angiver hvilken vej data flyder mellem de to systemer.
 
 - **Feltet Beskrivelse** <br>
 Det er muligt at tilføje en beskrivelse til relationen.
@@ -135,4 +138,5 @@ Der kan anvendes multiple filter ad gangen.
 <br>
 <br>
 
-<img width="1828" height="685" alt="image" src="https://github.com/user-attachments/assets/99de67ea-b331-44a2-b796-a12711795b01" />
+<img width="1656" height="716" alt="image" src="https://github.com/user-attachments/assets/dbce2f6b-038d-4038-a6db-f7ba5b9bd44a" />
+
