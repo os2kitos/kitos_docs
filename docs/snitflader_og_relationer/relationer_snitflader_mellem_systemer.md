@@ -87,9 +87,7 @@ Endeligt er det muligt:
 - At beskrive relationens frekvens
 - Angive Dataretning
 - At angive, hvilken kontrakt relationen eventuelt er omfattet af
+<br>
 
-
-## API - Relationer
-
-API dokumentation for relationer kan findes via API Swagger: https://os2web.atlassian.net/wiki/spaces/KITOS/pages/2059796583/Swagger+dokumentation 
+**API dokumentation for relationer kan findes via API Swagger:** https://os2web.atlassian.net/wiki/spaces/KITOS/pages/2059796583/Swagger+dokumentation 
 
