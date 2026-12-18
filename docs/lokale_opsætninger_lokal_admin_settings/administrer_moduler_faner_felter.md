@@ -63,8 +63,7 @@ Når et felt eller en hel fane er markeret, vises feltet og/eller fanen i bruger
 
 
 ### Inkluder modulet IT-systemer. 
-På tilsvarende måde er det muligt skjule kontrakt- og databehandlermodulet.
 Øverst ses muligheden for at skjule/vise hele system modulet - Er feltet markeret vises systemmodulet.
-
+På tilsvarende måde er det muligt skjule kontrakt- og databehandlermodulet.
 
 <img width="2495" height="661" alt="image" src="https://github.com/user-attachments/assets/65d636f8-07bf-45a2-9d03-49756e514518" />
