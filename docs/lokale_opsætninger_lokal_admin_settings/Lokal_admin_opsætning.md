@@ -120,7 +120,16 @@ Klikkes der på rediger knappen til højre, kan der ændres i rollens beskrivels
 
 <br>
 
+### SKRIV rettighed
 
+Hvis en rolle har SKRIV rettighed er det markeret i kolonnen. En rolle med SKRIV rettighed har teknisk indflydelse på en bruger som får denne rolle tilknyttet.
+En bruger som kun har "Kigge-adgang" til hele Kitos, vil få SKRIV adgang til det specifikke system, kontrakt eller databehandling, hvor på brugeren får knyttet en rolle med SKRIV.
+
+<br>
+
+<img width="2203" height="494" alt="image" src="https://github.com/user-attachments/assets/dd857ed3-7bfc-4fba-b61f-002532c1ffad" />
+
+<br>
 
 
 ### Inkluder modulet IT-systemer. 
