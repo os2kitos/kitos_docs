@@ -1,12 +1,12 @@
 ---
-title: Introduktion til relationer og snitflader
+title: Introduktion til snitflader og relationer
 layout: default
 nav_order: 1
 parent: Snitflader og relationer
 ---
 
 
-## Introduktion til relationer og snitflader
+## Introduktion til snitflader og relationer
 
 ### Baggrund
 
