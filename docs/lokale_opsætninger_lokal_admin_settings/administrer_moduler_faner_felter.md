@@ -99,7 +99,7 @@ Der kan ændres LOKAL beskrivelse til de forskellige ved at klikke på rediger i
 
 <br>
 
-Disse beskrivelser vises ved udfaldslisterne.
+Disse beskrivelser vises ved udfaldslisterne, enten i felter, under felter eller via et lille "i"-ikon.
 
 <img width="719" height="444" alt="image" src="https://github.com/user-attachments/assets/e348e71c-ed03-49ac-9ebf-74a8d5934c43" />
 
