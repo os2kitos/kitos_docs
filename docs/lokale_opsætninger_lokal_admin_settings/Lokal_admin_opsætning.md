@@ -1,5 +1,5 @@
 ---
-title: Administrer moduler, faner og felter
+title: Lokal admin opsætning
 layout: default
 nav_order: 3
 parent: Lokale opsætninger og lokal admin settings
