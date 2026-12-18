@@ -120,6 +120,8 @@ Klikkes der på rediger knappen til højre, kan der ændres i rollens beskrivels
 
 <br>
 
+Mangler der en specifik rolle som din kommune har behov for, kan den tilføjes til bruttolisten der kan vælges fra, ved i indmelder dette til Kitos sekretariatet på mail: info@kitos.dk
+
 ### SKRIV rettighed
 
 Hvis en rolle har SKRIV rettighed er det markeret i kolonnen. En rolle med SKRIV rettighed har teknisk indflydelse på en bruger som får denne rolle tilknyttet.
